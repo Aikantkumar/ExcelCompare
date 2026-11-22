@@ -1,9 +1,9 @@
-# CompareExcel - Complete Project Plan
+# ExcelCompareColumns - Complete Project Plan
 
 ## Project Overview
 
-**Name:** CompareExcel
-**Domain:** compareexcel.com
+**Name:** ExcelCompareColumns
+**Domain:** excelcomparecolumns.com
 **Tech Stack:** Astro 5.x + Tailwind CSS v4 + TypeScript
 **Design System:** Bugatti-inspired luxury dark theme (from DESIGN.md)
 
@@ -320,7 +320,7 @@ import sitemap from '@astrojs/sitemap';
 import compress from 'astro-compress';
 
 export default defineConfig({
-  site: 'https://compareexcel.com',
+  site: 'https://excelcomparecolumns.com',
   output: 'hybrid', // Static for landing, SSR for tools
   adapter: node({ mode: 'standalone' }),
   integrations: [
@@ -452,7 +452,7 @@ body { @apply font-body text-base leading-relaxed; }
 
 ## Key Differentiators (vs excelcompare.org)
 
-| Area | excelcompare.org | CompareExcel (Our Plan) |
+| Area | excelcompare.org | ExcelCompareColumns (Our Plan) |
 |------|------------------|------------------------|
 | **Brand/Design** | Generic SaaS | Luxury dark theme, distinctive typography |
 | **Formula Diff** | ❌ Values only | ✅ Formulas + values |

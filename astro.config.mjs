@@ -3,10 +3,15 @@ import react from '@astrojs/react';
 import tailwindcss from '@tailwindcss/vite';
 import { visualizer } from 'rollup-plugin-visualizer';
 import sitemap from '@astrojs/sitemap';
+import { siteUrl } from './src/config.ts';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://excelcomparecolumns.com',
+  site: siteUrl,
+  trailingSlash: 'never',
+  build: {
+    format: 'file',
+  },
   integrations: [
     react(),
     sitemap({

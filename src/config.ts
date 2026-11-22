@@ -16,13 +16,36 @@ export const localeConfig: Record<Locale, { dir: 'ltr' | 'rtl'; locale: string; 
 
 export const siteUrl = 'https://excelcomparecolumns.com';
 
+export function cleanPathname(pathname: string): string {
+  let clean = pathname.split(/[?#]/)[0];
+  clean = clean.replace(/\/index(\.html)?$/, '');
+  clean = clean.replace(/\.html$/, '');
+  clean = clean.replace(/\/+/g, '/');
+  if (clean.length > 1 && clean.endsWith('/')) {
+    clean = clean.slice(0, -1);
+  }
+  return clean || '/';
+}
+
 export function getLocaleFromPathname(pathname: string): Locale {
+  const clean = cleanPathname(pathname);
   for (const loc of locales) {
-    if (pathname === `/${loc}/` || pathname.startsWith(`/${loc}/`)) {
+    if (clean === `/${loc}` || clean.startsWith(`/${loc}/`)) {
       return loc;
     }
   }
   return defaultLocale;
+}
+
+export function stripLocalePrefix(pathname: string): string {
+  const clean = cleanPathname(pathname);
+  for (const l of locales) {
+    if (clean === `/${l}` || clean.startsWith(`/${l}/`)) {
+      const rest = clean.slice(`/${l}`.length);
+      return rest === '' ? '/' : rest;
+    }
+  }
+  return clean;
 }
 
 export function getLocalizedPathname(locale: Locale, pathname: string): string {
@@ -31,24 +54,13 @@ export function getLocalizedPathname(locale: Locale, pathname: string): string {
   return `/${locale}${base === '/' ? '' : base}`;
 }
 
-export function stripLocalePrefix(pathname: string): string {
-  for (const l of locales) {
-    if (pathname === `/${l}/` || pathname.startsWith(`/${l}/`)) {
-      return pathname.slice(`/${l}`.length);
-    }
-    if (pathname === `/${l}`) return '/';
-  }
-  return pathname;
-}
-
 export function localizePath(pathname: string, locale: Locale): string {
-  const base = stripLocalePrefix(pathname);
-  const prefix = locale === defaultLocale ? '' : `/${locale}`;
-  return prefix === '' ? base : `${prefix}${base}`;
+  return getLocalizedPathname(locale, pathname);
 }
 
 export function buildCanonical(locale: Locale, pathname: string): string {
-  return `${siteUrl}${localizePath(pathname, locale)}`;
+  const path = localizePath(pathname, locale);
+  return `${siteUrl}${path}`;
 }
 
 export function isDefaultLocale(locale: Locale): boolean {

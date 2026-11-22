@@ -21,7 +21,7 @@ function flatten(obj, prefix = '') {
 const EN = JSON.parse(readFileSync(join(LANG_DIR, 'en.json'), 'utf8'));
 const enFlat = flatten(EN);
 
-const BRAND_TOKENS = ['ExcelCompareColumns', 'CompareExcel', 'Excel', 'SheetJS', '.xlsx', '.xls', '.csv', 'excelcomparecolumns.com', 'compareexcel.com'];
+const BRAND_TOKENS = ['ExcelCompareColumns', 'Excel', 'SheetJS', '.xlsx', '.xls', '.csv', 'excelcomparecolumns.com'];
 const IGNORE_SUBSTR = ['.xlsx, .xls, .csv', '.xlsx,.xls,.csv'];
 
 function isExempt(val) {

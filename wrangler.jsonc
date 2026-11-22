@@ -2,6 +2,7 @@
   "name": "excelcomparecolumns",
   "compatibility_date": "2026-10-25",
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash"
   }
 }
