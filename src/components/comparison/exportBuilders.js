@@ -1,5 +1,5 @@
 /**
- * Shared export builders for CompareExcel.
+ * Shared export builders for ExcelCompareColumns.
  *
  * All CSV / XLSX headers and type codes are stable ENGLISH constants and are
  * NOT translated. UI labels are handled by the calling components via t().
@@ -149,7 +149,7 @@ export function buildChangesExport(diffData, ctx = {}) {
 
   const summaryRows = [
     ['Property', 'Value'],
-    ['Tool', 'CompareExcel'],
+    ['Tool', 'ExcelCompareColumns'],
     ['Generated At', new Date().toISOString()],
     ['Left File', fileA],
     ['Right File', fileB],
@@ -270,7 +270,7 @@ export function buildColumnsExport(result, ctx = {}) {
 
   const summaryRows = [
     ['Property', 'Value'],
-    ['Tool', 'CompareExcel'],
+    ['Tool', 'ExcelCompareColumns'],
     ['Generated At', new Date().toISOString()],
     ['Left File', fileA],
     ['Right File', fileB],
@@ -380,7 +380,7 @@ export function buildReconcileExport(reconResult, ctx = {}) {
 
   const summaryRows = [
     ['Property', 'Value'],
-    ['Tool', 'CompareExcel'],
+    ['Tool', 'ExcelCompareColumns'],
     ['Generated At', new Date().toISOString()],
     ['Left File', fileA],
     ['Right File', fileB],
@@ -451,11 +451,11 @@ export function buildBatchExport(pairs) {
   const ts = new Date();
   const pad = (n) => String(n).padStart(2, '0');
   const timestamp = `${ts.getFullYear()}${pad(ts.getMonth() + 1)}${pad(ts.getDate())}-${pad(ts.getHours())}${pad(ts.getMinutes())}${pad(ts.getSeconds())}`;
-  const csvFilename = `compareexcel_batch_${timestamp}.csv`;
+  const csvFilename = `excelcomparecolumns_batch_${timestamp}.csv`;
 
   const summaryRows = [
     ['Property', 'Value'],
-    ['Tool', 'CompareExcel'],
+    ['Tool', 'ExcelCompareColumns'],
     ['Generated At', new Date().toISOString()],
     ['Total Pairs', String(list.length)],
     ['Completed', String(list.filter((p) => p.status === 'DONE').length)],
@@ -468,7 +468,7 @@ export function buildBatchExport(pairs) {
   ];
 
   const workbook = buildWorkbook(sheets);
-  const xlsxFilename = `compareexcel_batch_${timestamp}.xlsx`;
+  const xlsxFilename = `excelcomparecolumns_batch_${timestamp}.xlsx`;
 
   return { csv: { content: csvContent, filename: csvFilename }, workbook, xlsxFilename };
 }

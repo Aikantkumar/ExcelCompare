@@ -55,7 +55,7 @@ ok('sanitizeForCsv');
 
 // ---- buildFilename ----
 const fn = buildFilename({ mode: 'changes', left: 'Register V1.xlsx', right: 'Financial Q3, Report!.xls', part: 'all-changes', ext: 'csv' });
-assert.ok(fn.startsWith('compareexcel_changes_all-changes_'), 'prefix');
+assert.ok(fn.startsWith('excelcomparecolumns_changes_all-changes_'), 'prefix');
 assert.ok(fn.endsWith('.csv'), 'ext');
 assert.ok(!/[\[\]:*?\\/]/.test(fn.split('_vs_')[1]), 'no invalid right-chars');
 // extension stripped
@@ -66,7 +66,7 @@ assert.ok(!/[,!]/.test(fn), 'special chars replaced');
 // length cap
 const long = buildFilename({ mode: 'changes', left: 'A'.repeat(100), right: 'B', ext: 'csv' });
 const leftPart = long.split('_vs_')[0];
-assert.ok(leftPart.length <= 'compareexcel_changes_'.length + 40, 'left name capped');
+assert.ok(leftPart.length <= 'excelcomparecolumns_changes_'.length + 40, 'left name capped');
 ok('buildFilename');
 
 // ---- buildChangesExport: ordering + row numbers ----

@@ -46,7 +46,7 @@
   },
   "competitor": {
     "matrixHeading": "MATRICE CONCURRENTIELLE",
-    "title": "POURQUOI COMPAREEXCEL SURPERFORME LES OUTILS DE DIFF GÉNÉRIQUES",
+    "title": "POURQUOI EXCELCOMPARECOLUMNS SURPERFORME LES OUTILS DE DIFF GÉNÉRIQUES",
     "desc": "Conçu dès le départ pour résoudre les limitations fondamentales du diff de tableur en ligne standard.",
     "colFeature": "FONCTIONNALITÉ ET CAPACITÉ",
     "colGeneric": "OUTILS GÉNÉRIQUES (ex. excelcompare.org)",
@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "Moteur de diff de tableur côté client de haute précision conçu pour un compromis de données zéro, une prise de conscience des formules et une réconciliation visuelle instantanée.",
-    "domain": "DOMAINE: COMPAREEXCEL.COM",
+    "domain": "DOMAINE: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "MODES DE COMPARAISON",
     "visualFileDiff": "Diff de fichier visuel",
     "setColumnCompare": "Comparer les colonnes par ensemble",
@@ -146,7 +146,7 @@
     "about": {
       "title": "À propos de ExcelCompareColumns — Moteur de diff de feuille de calcul côté client haute précision",
       "description": "Découvrez ExcelCompareColumns : un outil de comparaison de tableur côté client pour diff des fichiers, colonnes, feuilles et listes Excel avec zéro import sur serveur, inspection de formules et confidentialité totale.",
-      "keywords": "à propos de compareexcel, excel comparer, diff de tableur, comparaison côté client, équipe compareexcel"
+      "keywords": "à propos de excelcomparecolumns, excel comparer, diff de tableur, comparaison côté client, équipe excelcomparecolumns"
     },
     "features": {
       "title": "ExcelCompareColumns Fonctionnalités — Matrice de diff de colonne et feuille Excel",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "Conditions Générales — ExcelCompareColumns",
       "description": "Conditions générales d'utilisation de ExcelCompareColumns, l'outil de comparaison de tableur côté client.",
-      "keywords": "conditions générales compareexcel, conditions d'utilisation compareexcel"
+      "keywords": "conditions générales excelcomparecolumns, conditions d'utilisation excelcomparecolumns"
     },
     "contact": {
       "title": "Contactez-nous — ExcelCompareColumns",
       "description": "Contactez ExcelCompareColumns pour le support, les retours ou les questions sur la comparaison de tableur.",
-      "keywords": "contact compareexcel, support compareexcel, contact compareexcel"
+      "keywords": "contact excelcomparecolumns, support excelcomparecolumns, contact excelcomparecolumns"
     },
     "compare": {
       "title": "Excel Comparer Deux Fichiers — Diff de tableur en ligne avec défilement synchronisé",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "Page Non Trouvée — ExcelCompareColumns",
       "description": "La page que vous recherchez n’existe pas. Retournez sur ExcelCompareColumns et comparez des feuilles de calcul en ligne 100% côté client.",
-      "keywords": "compareexcel, page non trouvée, 404, comparer excel, diff tableur",
+      "keywords": "excelcomparecolumns, page non trouvée, 404, comparer excel, diff tableur",
       "heading": "404",
       "message": "Cette page est introuvable. L’URL est peut-être incorrecte ou la page a été déplacée.",
       "button": "COMMENCER À COMPARER"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "Erreur Serveur — ExcelCompareColumns",
       "description": "Un problème est survenu de notre côté. Veuillez réessayer ou retourner sur ExcelCompareColumns pour comparer des feuilles de calcul en ligne.",
-      "keywords": "compareexcel, erreur serveur, 500, comparer excel",
+      "keywords": "excelcomparecolumns, erreur serveur, 500, comparer excel",
       "heading": "500",
       "message": "Nous sommes désolés, une erreur interne est survenue. Veuillez actualiser la page.",
       "button": "RÉESSAYER"
@@ -246,7 +246,7 @@
     "dropTwo": "DÉPOSEZ DEUX FICHIERS EXCEL CI-DESSUS POUR COMMENCER",
     "dropTwoDesc": "Ou choisissez un échantillon de démonstration ci-dessus pour tester les écarts de formules et d’ordonnancement.",
     "exportTitle": "Rapport d’Audit Diff ExcelCompareColumns",
-    "exportReportTitle": "RAPPORT D’AUDIT COMPAREEXCEL",
+    "exportReportTitle": "RAPPORT D’AUDIT EXCELCOMPARECOLUMNS",
     "leftFile": "FICHIER GAUCHE",
     "rightFile": "FICHIER DROIT",
     "sheet": "FEUILLE",
@@ -596,7 +596,7 @@
       "seoStart": "Prêt à <strong>comparer des colonnes Excel</strong>, <strong>comparer deux feuilles</strong> ou mener un audit complet entre deux fichiers ? Ouvrez l’espace de travail, déposez vos classeurs et visualisez immédiatement les résultats dans votre navigateur. Sans inscription, gratuit et sans installation."
     },
     "about": {
-      "eyebrow": "À PROPOS DE COMPAREEXCEL",
+      "eyebrow": "À PROPOS DE EXCELCOMPARECOLUMNS",
       "title": "MOTEUR DIFFÉRENTIEL DE FEUILLES DE CALCUL DE HAUTE PRÉCISION",
       "subtitle": "Conçu pour les analystes, comptables et ingénieurs qui doivent comparer des fichiers Excel sans téléverser de données sensibles vers un serveur.",
       "privacyTitle": "NOTRE ENGAGEMENT SUR LA CONFIDENTIALITÉ",

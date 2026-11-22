@@ -1,7 +1,7 @@
 ---
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
-import { localeConfig, type Locale, defaultLocale, locales, getLocaleFromPathname, buildCanonical, gaMeasurementId } from '../config';
+import { localeConfig, type Locale, defaultLocale, locales, getLocaleFromPathname, buildCanonical } from '../config';
 import '../styles/global.css';
 
 interface Props {
@@ -28,6 +28,7 @@ const {
 const lang = (propLang ?? getLocaleFromPathname(Astro.url.pathname)) as Locale;
 const bcp47 = localeConfig[lang].locale.replace(/_/g, '-');
 const canonical = propCanonical ?? buildCanonical(lang, Astro.url.pathname);
+const gaId = 'G-5DC66G81BH';
 
 const ogUrl = canonical;
 const siteName = "ExcelCompareColumns";
@@ -40,27 +41,20 @@ const alternates = [...locales, 'x-default'] as (Locale | 'x-default')[];
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    {import.meta.env.PROD ? (
-      <!-- Google tag (gtag.js) -->
-      <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-RWL8QFE4RW"></script>
-      <script is:inline>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-RWL8QFE4RW');
-      </script>
-    ) : null}
-    {import.meta.env.PROD && (
-      <!-- Google tag (gtag.js) -->
-      <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-RWL8QFE4RW"></script>
-      <script is:inline>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-RWL8QFE4RW');
-      </script>
-    )}
     <meta name="theme-color" content="#000000" />
+    {import.meta.env.PROD && (
+      <>
+        <!-- Google tag (gtag.js) -->
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+        <script is:inline set:html={`
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', '${gaId}');
+        `} />
+      </>
+    )}
     <script is:inline>{`
       try {
         var t = localStorage.getItem('theme');

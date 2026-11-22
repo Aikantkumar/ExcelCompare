@@ -13,7 +13,7 @@ export function getStaticPaths() {
 const { lang } = Astro.params;
 const localeLang = (lang ?? defaultLocale) as Locale;
 const title = t(localeLang, 'pages.privacy.title', "Excel Compare Privacy — 100% Client-Side Browser Processing");
-const description = t(localeLang, 'pages.privacy.description', "CompareExcel privacy guarantee: all excel compare columns, sheets, and files processing runs 100% locally in your browser. Zero server uploads.");
+const description = t(localeLang, 'pages.privacy.description', "ExcelCompareColumns privacy guarantee: all excel compare columns, sheets, and files processing runs 100% locally in your browser. Zero server uploads.");
 const keywords = t(localeLang, 'pages.privacy.keywords', "excel compare columns, excel compare, excel compare two files, online excel compare, excel compare privacy");
 
 ---

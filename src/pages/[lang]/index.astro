@@ -12,7 +12,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const localeLang = (lang ?? defaultLocale) as Locale;
-const title = t(localeLang, 'pages.index.title', "CompareExcel — Online Excel Compare Columns & Spreadsheet Diff Tool");
+const title = t(localeLang, 'pages.index.title', "ExcelCompareColumns — Online Excel Compare Columns & Spreadsheet Diff Tool");
 const description = t(localeLang, 'pages.index.description', "Compare Excel spreadsheets online for free. Compare two columns, two sheets, two files, dates, and cell-by-cell differences with 100% private client-side processing.");
 const keywords = t(localeLang, 'pages.index.keywords', "excel compare columns, excel compare, excel compare two columns, excel compare two sheets, excel compare two files, online excel compare");
 

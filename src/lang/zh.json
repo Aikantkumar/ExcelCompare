@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "为零数据妥协、公式感知和即时可视化对账构建的高精度客户端电子表格差异引擎。",
-    "domain": "域名: COMPAREEXCEL.COM",
+    "domain": "域名: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "比较模式",
     "visualFileDiff": "可视文件差异",
     "setColumnCompare": "集合列比较",
@@ -146,7 +146,7 @@
     "about": {
       "title": "关于 ExcelCompareColumns — 高精度客户端电子表格差异引擎",
       "description": "了解 ExcelCompareColumns：用于差异比较 Excel 文件、列、表和列表的客户端电子表格比较工具，零服务器上传，公式检查，完全隐私。",
-      "keywords": "关于 compareexcel, excel 比较, 电子表格差异, 客户端比较, compareexcel 团队"
+      "keywords": "关于 excelcomparecolumns, excel 比较, 电子表格差异, 客户端比较, excelcomparecolumns 团队"
     },
     "features": {
       "title": "ExcelCompareColumns 功能 — Excel 列比较和表差异矩阵",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "条款与条件 — ExcelCompareColumns",
       "description": "使用 ExcelCompareColumns（客户端电子表格比较工具）的条款和条件。",
-      "keywords": "条款条件 compareexcel, compareexcel 使用条款"
+      "keywords": "条款条件 excelcomparecolumns, excelcomparecolumns 使用条款"
     },
     "contact": {
       "title": "联系我们 — ExcelCompareColumns",
       "description": "联系 ExcelCompareColumns 以获取支持、反馈或关于电子表格比较的问题。",
-      "keywords": "联系 compareexcel, 支持 compareexcel, compareexcel 联系"
+      "keywords": "联系 excelcomparecolumns, 支持 excelcomparecolumns, excelcomparecolumns 联系"
     },
     "compare": {
       "title": "Excel 比较两个文件 — 带同步滚动的在线电子表格差异",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "页面未找到 — ExcelCompareColumns",
       "description": "您要查找的页面不存在。返回 ExcelCompareColumns，100% 在客户端在线比较电子表格。",
-      "keywords": "compareexcel, 页面未找到, 404, 比较 excel, 电子表格差异",
+      "keywords": "excelcomparecolumns, 页面未找到, 404, 比较 excel, 电子表格差异",
       "heading": "404",
       "message": "未找到该页面。URL 可能输入错误，或者页面已移动。",
       "button": "开始比较"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "服务器错误 — ExcelCompareColumns",
       "description": "我们遇到了一些问题。请重试或返回 ExcelCompareColumns 在线比较电子表格。",
-      "keywords": "compareexcel, 服务器错误, 500, 比较 excel",
+      "keywords": "excelcomparecolumns, 服务器错误, 500, 比较 excel",
       "heading": "500",
       "message": "非常抱歉，我们遇到了一些问题。请尝试刷新页面。",
       "button": "重试"
@@ -246,7 +246,7 @@
     "dropTwo": "在上方拖入两个 EXCEL 文件以开始",
     "dropTwoDesc": "或点击右上角示例数据，即刻体验公式差异、行重排与列集合比对。",
     "exportTitle": "ExcelCompareColumns 差异审计报告",
-    "exportReportTitle": "COMPAREEXCEL 审计报告",
+    "exportReportTitle": "EXCELCOMPARECOLUMNS 审计报告",
     "leftFile": "左侧文件",
     "rightFile": "右侧文件",
     "sheet": "工作表",
@@ -596,7 +596,7 @@
       "seoStart": "准备好<strong>比较 Excel 列</strong>、<strong>比较两个工作表</strong>或开启全量<strong>双文件比对</strong>审计了吗？打开比对工作区，拖入您的工作簿，即可在本地浏览器中获得实时可视差异报告。无需注册、无需付费、免安装 — 随时随地享受精准、私密的电子表格比对。"
     },
     "about": {
-      "eyebrow": "关于 COMPAREEXCEL",
+      "eyebrow": "关于 EXCELCOMPARECOLUMNS",
       "title": "高精度电子表格差异比对引擎",
       "subtitle": "专为需要比对 Excel 文件而无需将敏感数据上传至服务器的分析师、会计师和工程师设计。",
       "privacyTitle": "我们的隐私立场",

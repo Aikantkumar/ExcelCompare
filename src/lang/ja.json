@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "データ妥協ゼロ、数式認識、即時の視覚的照合のために構築された、高精度なクライアントサイド スプレッドシート差分エンジン。",
-    "domain": "ドメイン: COMPAREEXCEL.COM",
+    "domain": "ドメイン: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "比較モード",
     "visualFileDiff": "ビジュアルファイル差分",
     "setColumnCompare": "セット列比較",
@@ -146,7 +146,7 @@
     "about": {
       "title": "ExcelCompareColumns について — 高精度クライアントサイド スプレッドシート差分エンジン",
       "description": "ExcelCompareColumns について学ぶ：Excel ファイル、列、シート、リストを差分比較するクライアントサイド スプレッドシート比較ツール。ゼロサーバーアップロード、数式検査、完全プライバシー。",
-      "keywords": "compareexcel について, excel 比較, スプレッドシート差分, クライアントサイド比較, compareexcel チーム"
+      "keywords": "excelcomparecolumns について, excel 比較, スプレッドシート差分, クライアントサイド比較, excelcomparecolumns チーム"
     },
     "features": {
       "title": "ExcelCompareColumns 機能 — Excel 列比較とシート差分マトリックス",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "利用規約 — ExcelCompareColumns",
       "description": "ExcelCompareColumns（クライアントサイド スプレッドシート比較ツール）を使用するための利用規約。",
-      "keywords": "利用規約 compareexcel, compareexcel 利用規約"
+      "keywords": "利用規約 excelcomparecolumns, excelcomparecolumns 利用規約"
     },
     "contact": {
       "title": "お問い合わせ — ExcelCompareColumns",
       "description": "スプレッドシート比較に関するサポート、フィードバック、ご質問は ExcelCompareColumns まで。",
-      "keywords": "compareexcel お問い合わせ, compareexcel サポート, compareexcel 連絡先"
+      "keywords": "excelcomparecolumns お問い合わせ, excelcomparecolumns サポート, excelcomparecolumns 連絡先"
     },
     "compare": {
       "title": "Excel ファイル 2 つを比較 — 同期スクロール付きオンラインスプレッドシート差分",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "ページが見つかりません — ExcelCompareColumns",
       "description": "お探しのページは存在しません。ExcelCompareColumnsに戻り、100%クライアントサイドでスプレッドシートをオンライン比較しましょう。",
-      "keywords": "compareexcel, ページが見つかりません, 404, excel 比較, スプレッドシート 差分",
+      "keywords": "excelcomparecolumns, ページが見つかりません, 404, excel 比較, スプレッドシート 差分",
       "heading": "404",
       "message": "ページが見つかりませんでした。URLが間違っているか、ページが移動した可能性があります。",
       "button": "比較を開始"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "サーバーエラー — ExcelCompareColumns",
       "description": "問題が発生しました。もう一度お試しいただくか、ExcelCompareColumnsに戻ってスプレッドシートをオンライン比較してください。",
-      "keywords": "compareexcel, サーバーエラー, 500, excel 比較",
+      "keywords": "excelcomparecolumns, サーバーエラー, 500, excel 比較",
       "heading": "500",
       "message": "申し訳ありませんが、内部エラーが発生しました。ページを再読み込みしてください。",
       "button": "再試行"
@@ -246,7 +246,7 @@
     "dropTwo": "開始するには上に2つのEXCELファイルをドロップしてください",
     "dropTwoDesc": "または右上のデモサンプルを選択して、数式の違い、行の並べ替え、集合比較を即座にテストできます。",
     "exportTitle": "ExcelCompareColumns 差分監査レポート",
-    "exportReportTitle": "COMPAREEXCEL 監査レポート",
+    "exportReportTitle": "EXCELCOMPARECOLUMNS 監査レポート",
     "leftFile": "左側ファイル",
     "rightFile": "右側ファイル",
     "sheet": "シート",
@@ -596,7 +596,7 @@
       "seoStart": "<strong>Excelの列の比較</strong>、<strong>2つのシートの比較</strong>、または完全な<strong>2つのファイルの比較</strong>監査を実行する準備はできましたか？比較ワークスペースを開き、ワークブックをドロップして、ローカルブラウザで即座に視覚的な差分を確認しましょう。登録不要、クレジットカード不要、インストール不要 — 必要なときにいつでも正確で安全なスプレッドシート比較が可能です。"
     },
     "about": {
-      "eyebrow": "COMPAREEXCEL について",
+      "eyebrow": "EXCELCOMPARECOLUMNS について",
       "title": "高精度スプレッドシート差分エンジン",
       "subtitle": "機密データをサーバーにアップロードすることなく、Excelファイルの差分を検出する必要があるアナリスト、会計士、エンジニア向けに構築されました。",
       "privacyTitle": "プライバシーへの取り組み",

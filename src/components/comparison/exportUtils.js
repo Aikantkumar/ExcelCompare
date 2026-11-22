@@ -1,5 +1,5 @@
 /**
- * Shared CSV / XLSX export utilities for CompareExcel.
+ * Shared CSV / XLSX export utilities for ExcelCompareColumns.
  *
  * Schema rule: CSV and XLSX headers and type codes are stable ENGLISH constants
  * and are NOT translated, so downstream tools keep working. Only the UI labels
@@ -84,7 +84,7 @@ export function downloadBlob(blob, filename) {
 }
 
 /**
- * Format: compareexcel_<mode>[_<part>]_<left>_vs_<right>_<YYYYMMDD-HHmmss>.<ext>
+ * Format: excelcomparecolumns_<mode>[_<part>]_<left>_vs_<right>_<YYYYMMDD-HHmmss>.<ext>
  * Strip file extensions from left and right, replace characters outside
  * [A-Za-z0-9._-] with "_", and cap each name at 40 chars.
  */
@@ -107,7 +107,7 @@ export function buildFilename({ mode, left, right, part, ext }) {
   const cleanLeft = cleanName(left);
   const cleanRight = cleanName(right);
   const partSegment = part ? `_${part}` : '';
-  return `compareexcel_${mode}${partSegment}_${cleanLeft}_vs_${cleanRight}_${ts}.${ext}`;
+  return `excelcomparecolumns_${mode}${partSegment}_${cleanLeft}_vs_${cleanRight}_${ts}.${ext}`;
 };
 
 /**

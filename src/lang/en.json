@@ -46,7 +46,7 @@
   },
   "competitor": {
     "matrixHeading": "COMPETITIVE MATRIX",
-    "title": "WHY COMPAREEXCEL OUTPERFORMS GENERIC DIFF TOOLS",
+    "title": "WHY EXCELCOMPARECOLUMNS OUTPERFORMS GENERIC DIFF TOOLS",
     "desc": "Designed from the ground up to solve the core limitations of standard online spreadsheet diffing.",
     "colFeature": "FEATURE & CAPABILITY",
     "colGeneric": "GENERIC TOOLS (e.g. excelcompare.org)",
@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "High-precision client-side spreadsheet diff engine built for zero data compromise, formula awareness, and instant visual reconciliation.",
-    "domain": "DOMAIN: COMPAREEXCEL.COM",
+    "domain": "DOMAIN: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "COMPARISON MODES",
     "visualFileDiff": "Visual File Diff",
     "setColumnCompare": "Set Column Compare",
@@ -146,7 +146,7 @@
     "about": {
       "title": "About ExcelCompareColumns — High-Precision Client-Side Spreadsheet Diff Engine",
       "description": "Learn about ExcelCompareColumns: a client-side spreadsheet comparison tool for diffing Excel files, columns, sheets, and lists with zero server uploads, formula inspection, and full privacy.",
-      "keywords": "about compareexcel, excel compare, spreadsheet diff, client-side comparison, compareexcel team"
+      "keywords": "about excelcomparecolumns, excel compare, spreadsheet diff, client-side comparison, excelcomparecolumns team"
     },
     "features": {
       "title": "ExcelCompareColumns Features — Excel Compare Columns & Sheet Diff Matrix",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "Terms & Conditions — ExcelCompareColumns",
       "description": "Terms and conditions for using ExcelCompareColumns, the client-side spreadsheet comparison tool.",
-      "keywords": "terms conditions compareexcel, compareexcel terms of use"
+      "keywords": "terms conditions excelcomparecolumns, excelcomparecolumns terms of use"
     },
     "contact": {
       "title": "Contact Us — ExcelCompareColumns",
       "description": "Contact ExcelCompareColumns for support, feedback, or questions about spreadsheet comparison.",
-      "keywords": "contact compareexcel, support compareexcel, compareexcel contact"
+      "keywords": "contact excelcomparecolumns, support excelcomparecolumns, excelcomparecolumns contact"
     },
     "compare": {
       "title": "Excel Compare Two Files — Online Spreadsheet Diff with Sync Scroll",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "Page Not Found — ExcelCompareColumns",
       "description": "The page you're looking for doesn't exist. Return to ExcelCompareColumns and compare spreadsheets online, 100% client-side.",
-      "keywords": "compareexcel, page not found, 404, excel compare, spreadsheet diff",
+      "keywords": "excelcomparecolumns, page not found, 404, excel compare, spreadsheet diff",
       "heading": "404",
       "message": "This page could not be found. The URL may be mistyped or the page may have moved.",
       "button": "START COMPARING"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "Server Error — ExcelCompareColumns",
       "description": "Something went wrong on our end. Please try again or return to ExcelCompareColumns to compare spreadsheets online.",
-      "keywords": "compareexcel, server error, 500, excel compare",
+      "keywords": "excelcomparecolumns, server error, 500, excel compare",
       "heading": "500",
       "message": "We're sorry, but something went wrong on our end. Please try refreshing the page.",
       "button": "TRY AGAIN"
@@ -373,7 +373,7 @@
       "seoStart": "Ready to <strong>excel compare columns</strong>, <strong>excel compare two sheets</strong>, or run a full <strong>excel compare two files</strong> audit? Open the comparison workspace, drop your workbooks, and review instant visual diffs in your local browser. No sign-up, no credit card, and no installation required — just accurate, private spreadsheet comparison whenever you need it."
     },
     "about": {
-      "eyebrow": "ABOUT COMPAREEXCEL",
+      "eyebrow": "ABOUT EXCELCOMPARECOLUMNS",
       "title": "HIGH-PRECISION SPREADSHEET DIFF ENGINE",
       "subtitle": "Built for analysts, accountants, and engineers who need to diff Excel files without uploading sensitive data to a server.",
       "privacyTitle": "OUR STANCE ON PRIVACY",
@@ -425,7 +425,7 @@
     "dropTwo": "DROP TWO EXCEL FILES ABOVE TO START",
     "dropTwoDesc": "Or select one of the demo samples at the top right to instantly test formula differences, row reordering, and set comparisons.",
     "exportTitle": "ExcelCompareColumns Diff Audit Report",
-    "exportReportTitle": "COMPAREEXCEL AUDIT REPORT",
+    "exportReportTitle": "EXCELCOMPARECOLUMNS AUDIT REPORT",
     "leftFile": "LEFT FILE",
     "rightFile": "RIGHT FILE",
     "sheet": "SHEET",

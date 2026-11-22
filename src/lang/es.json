@@ -46,7 +46,7 @@
   },
   "competitor": {
     "matrixHeading": "MATRIZ COMPETITIVA",
-    "title": "POR QUÉ COMPAREEXCEL SUPERA LAS HERRAMIENTAS DIF GENÉRICAS",
+    "title": "POR QUÉ EXCELCOMPARECOLUMNS SUPERA LAS HERRAMIENTAS DIF GENÉRICAS",
     "desc": "Diseñado desde cero para resolver las limitaciones principales de la comparación de hojas de cálculo en línea estándar.",
     "colFeature": "CARACTERÍSTICA Y CAPACIDAD",
     "colGeneric": "HERRAMIENTAS GENÉRICAS (p. ej. excelcompare.org)",
@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "Motor diferencial de hojas de cálculo del lado del cliente de alta precisión construido para compromiso cero de datos, conciencia de fórmulas y reconciliación visual instantánea.",
-    "domain": "DOMINIO: COMPAREEXCEL.COM",
+    "domain": "DOMINIO: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "MODOS DE COMPARACIÓN",
     "visualFileDiff": "Dif de archivo visual",
     "setColumnCompare": "Comparar columnas de conjunto",
@@ -146,7 +146,7 @@
     "about": {
       "title": "Acerca de ExcelCompareColumns — Motor diferencial de hojas de cálculo del lado del cliente de alta precisión",
       "description": "Conozca ExcelCompareColumns: una herramienta de comparación de hojas de cálculo del lado del cliente para diferenciar archivos, columnas, hojas y listas de Excel con cero subidas al servidor, inspección de fórmulas y privacidad total.",
-      "keywords": "acerca de compareexcel, excel comparar, diferencia de hoja de cálculo, comparación del lado del cliente, equipo compareexcel"
+      "keywords": "acerca de excelcomparecolumns, excel comparar, diferencia de hoja de cálculo, comparación del lado del cliente, equipo excelcomparecolumns"
     },
     "features": {
       "title": "ExcelCompareColumns Características — Matriz de diferencia de columnas y hojas de Excel",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "Términos y Condiciones — ExcelCompareColumns",
       "description": "Términos y condiciones para usar ExcelCompareColumns, la herramienta de comparación de hojas de cálculo del lado del cliente.",
-      "keywords": "términos condiciones compareexcel, términos de uso compareexcel"
+      "keywords": "términos condiciones excelcomparecolumns, términos de uso excelcomparecolumns"
     },
     "contact": {
       "title": "Contáctenos — ExcelCompareColumns",
       "description": "Contáctenos con ExcelCompareColumns para soporte, comentarios o preguntas sobre la comparación de hojas de cálculo.",
-      "keywords": "contacto compareexcel, soporte compareexcel, contacto compareexcel"
+      "keywords": "contacto excelcomparecolumns, soporte excelcomparecolumns, contacto excelcomparecolumns"
     },
     "compare": {
       "title": "Excel Compare Dos Archivos — Diferencia de hojas de cálculo en línea con desplazamiento sincronizado",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "Página No Encontrada — ExcelCompareColumns",
       "description": "La página que buscas no existe. Vuelve a ExcelCompareColumns y compara hojas de cálculo en línea, 100% del lado del cliente.",
-      "keywords": "compareexcel, página no encontrada, 404, comparar excel, diferencia de hoja de cálculo",
+      "keywords": "excelcomparecolumns, página no encontrada, 404, comparar excel, diferencia de hoja de cálculo",
       "heading": "404",
       "message": "Esta página no se ha encontrado. La URL puede estar mal escrita o la página puede haberse movido.",
       "button": "EMPEZAR A COMPARAR"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "Error del Servidor — ExcelCompareColumns",
       "description": "Algo salió mal de nuestra parte. Inténtalo de nuevo o vuelve a ExcelCompareColumns para comparar hojas de cálculo en línea.",
-      "keywords": "compareexcel, error del servidor, 500, comparar excel",
+      "keywords": "excelcomparecolumns, error del servidor, 500, comparar excel",
       "heading": "500",
       "message": "Lo sentimos, pero algo salió mal de nuestra parte. Intenta recargar la página.",
       "button": "INTENTAR DE NUEVO"
@@ -246,7 +246,7 @@
     "dropTwo": "SUELTA DOS ARCHIVOS DE EXCEL ARRIBA PARA COMENZAR",
     "dropTwoDesc": "O selecciona una de las pruebas de demostración en la parte superior derecha para probar instantáneamente diferencias de fórmula, reordenamiento de filas y comparaciones de conjuntos.",
     "exportTitle": "Informe de Auditoría de Diferencias de ExcelCompareColumns",
-    "exportReportTitle": "INFORME DE AUDITORÍA DE COMPAREEXCEL",
+    "exportReportTitle": "INFORME DE AUDITORÍA DE EXCELCOMPARECOLUMNS",
     "leftFile": "ARCHIVO IZQUIERDO",
     "rightFile": "ARCHIVO DERECHO",
     "sheet": "HOJA",
@@ -596,7 +596,7 @@
       "seoStart": "¿Listo para <strong>comparar columnas de Excel</strong>, <strong>comparar dos hojas de Excel</strong> o ejecutar una auditoría completa de <strong>comparar dos archivos de Excel</strong>? Abre el espacio de comparación, suelta tus libros de trabajo y revisa diferencias visuales instantáneas en tu navegador local. Sin registro, sin tarjeta de crédito y sin instalación requerida — solo comparación de hojas de cálculo precisa y privada cuando lo necesites."
     },
     "about": {
-      "eyebrow": "ACERCA DE COMPAREEXCEL",
+      "eyebrow": "ACERCA DE EXCELCOMPARECOLUMNS",
       "title": "MOTOR DIFERENCIAL DE HOJAS DE CÁLCULO DE ALTA PRECISIÓN",
       "subtitle": "Diseñado para analistas, contadores e ingenieros que necesitan diferenciar archivos de Excel sin subir datos sensibles a un servidor.",
       "privacyTitle": "NUESTRA POSTURA SOBRE LA PRIVACIDAD",

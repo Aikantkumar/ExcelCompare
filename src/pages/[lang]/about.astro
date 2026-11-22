@@ -12,9 +12,9 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const localeLang = (lang ?? defaultLocale) as Locale;
-const title = t(localeLang, 'pages.about.title', "About CompareExcel — High-Precision Client-Side Spreadsheet Diff Engine");
-const description = t(localeLang, 'pages.about.description', "Learn about CompareExcel: a client-side spreadsheet comparison tool for diffing Excel files, columns, sheets, and lists with zero server uploads, formula inspection, and full privacy.");
-const keywords = t(localeLang, 'pages.about.keywords', "about compareexcel, excel compare, spreadsheet diff, client-side comparison, compareexcel team");
+const title = t(localeLang, 'pages.about.title', "About ExcelCompareColumns — High-Precision Client-Side Spreadsheet Diff Engine");
+const description = t(localeLang, 'pages.about.description', "Learn about ExcelCompareColumns: a client-side spreadsheet comparison tool for diffing Excel files, columns, sheets, and lists with zero server uploads, formula inspection, and full privacy.");
+const keywords = t(localeLang, 'pages.about.keywords', "about excelcomparecolumns, excel compare, spreadsheet diff, client-side comparison, excelcomparecolumns team");
 
 ---
 

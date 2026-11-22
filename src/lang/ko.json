@@ -113,7 +113,7 @@
   },
   "footer": {
     "brandDesc": "데이터 타협 제로, 수식 인식, 즉각적인 시각적 대조를 위해 구축된 고정밀 클라이언트 사이드 스프레드시트 차이 엔진입니다.",
-    "domain": "도메인: COMPAREEXCEL.COM",
+    "domain": "도메인: EXCELCOMPARECOLUMNS.COM",
     "comparisonModes": "비교 모드",
     "visualFileDiff": "시각적 파일 차이",
     "setColumnCompare": "집합 열 비교",
@@ -146,7 +146,7 @@
     "about": {
       "title": "ExcelCompareColumns 소개 — 고정밀 클라이언트 사이드 스프레드시트 차이 엔진",
       "description": "ExcelCompareColumns에 대해 알아보세요: Excel 파일, 열, 시트, 목록을 차이 비교하는 클라이언트 사이드 스프레드시트 비교 도구입니다. 서버 업로드 제로, 수식 검사, 완전한 개인정보 보호.",
-      "keywords": "compareexcel 소개, excel 비교, 스프레드시트 차이, 클라이언트 사이드 비교, compareexcel 팀"
+      "keywords": "excelcomparecolumns 소개, excel 비교, 스프레드시트 차이, 클라이언트 사이드 비교, excelcomparecolumns 팀"
     },
     "features": {
       "title": "ExcelCompareColumns 기능 — Excel 열 비교 및 시트 차이 매트릭스",
@@ -171,12 +171,12 @@
     "terms": {
       "title": "이용 약관 — ExcelCompareColumns",
       "description": "ExcelCompareColumns(클라이언트 사이드 스프레드시트 비교 도구) 사용을 위한 이용 약관입니다.",
-      "keywords": "약관 compareexcel, compareexcel 이용 약관"
+      "keywords": "약관 excelcomparecolumns, excelcomparecolumns 이용 약관"
     },
     "contact": {
       "title": "문의하기 — ExcelCompareColumns",
       "description": "스프레드시트 비교에 대한 지원, 피드백 또는 질문은 ExcelCompareColumns로 문의하세요.",
-      "keywords": "compareexcel 연락, compareexcel 지원, compareexcel 문의"
+      "keywords": "excelcomparecolumns 연락, excelcomparecolumns 지원, excelcomparecolumns 문의"
     },
     "compare": {
       "title": "Excel 두 파일 비교 — 동기화 스크롤이 있는 온라인 스프레드시트 차이",
@@ -201,7 +201,7 @@
     "error404": {
       "title": "페이지를 찾을 수 없습니다 — ExcelCompareColumns",
       "description": "찾으시는 페이지가 존재하지 않습니다. ExcelCompareColumns로 돌아가 100% 클라이언트 측에서 스프레드시트를 온라인으로 비교하세요.",
-      "keywords": "compareexcel, 페이지를 찾을 수 없음, 404, 엑셀 비교, 스프레드시트 차이",
+      "keywords": "excelcomparecolumns, 페이지를 찾을 수 없음, 404, 엑셀 비교, 스프레드시트 차이",
       "heading": "404",
       "message": "페이지를 찾을 수 없습니다. URL을 잘못 입력했거나 페이지가 이동되었을 수 있습니다.",
       "button": "비교 시작하기"
@@ -209,7 +209,7 @@
     "error500": {
       "title": "서버 오류 — ExcelCompareColumns",
       "description": "서버 측에 문제가 발생했습니다. 다시 시도하시거나 ExcelCompareColumns로 돌아가 스프레드시트를 비교하세요.",
-      "keywords": "compareexcel, 서버 오류, 500, 엑셀 비교",
+      "keywords": "excelcomparecolumns, 서버 오류, 500, 엑셀 비교",
       "heading": "500",
       "message": "죄송합니다. 서버 처리 중 문제가 발생했습니다. 페이지를 새로고침해 주세요.",
       "button": "다시 시도"
@@ -246,7 +246,7 @@
     "dropTwo": "시작하려면 위에 두 개의 EXCEL 파일을 끌어다 놓으세요",
     "dropTwoDesc": "또는 우측 상단의 데모 샘플을 선택하여 수식 차이와 행 정렬을 즉시 체험해 보세요.",
     "exportTitle": "ExcelCompareColumns 차이 감사 보고서",
-    "exportReportTitle": "COMPAREEXCEL 감사 보고서",
+    "exportReportTitle": "EXCELCOMPARECOLUMNS 감사 보고서",
     "leftFile": "왼쪽 파일",
     "rightFile": "오른쪽 파일",
     "sheet": "시트",
@@ -596,7 +596,7 @@
       "seoStart": "<strong>Excel 열 비교</strong>, <strong>두 시트 비교</strong> 또는 종합적인 <strong>파일 간 차이 감사</strong>를 수행할 준비가 되셨나요? 작업 공간을 열고 통합 문서를 끌어다 놓기만 하면 즉각적인 시각적 비교가 진행됩니다. 가입이나 결제 없이 언제든 편리하게 이용하세요."
     },
     "about": {
-      "eyebrow": "COMPAREEXCEL 소개",
+      "eyebrow": "EXCELCOMPARECOLUMNS 소개",
       "title": "초정밀 스프레드시트 차이 분석 엔진",
       "subtitle": "민감한 데이터를 서버에 업로드하지 않고 Excel 파일 간 차이점을 비교해야 하는 분석가, 회계사, 엔지니어를 위해 제작되었습니다.",
       "privacyTitle": "개인정보 보호 원칙",
