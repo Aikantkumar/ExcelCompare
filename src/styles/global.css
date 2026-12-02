@@ -55,6 +55,8 @@
   --radius-none: 0px;
   --radius-pill: 9999px;
   --radius-full: 9999px;
+
+  --ctrl-h: 40px;
 }
 
 /* Base Styles adhering to DESIGN.md */
@@ -458,4 +460,390 @@ table[style*="table-layout: fixed"] {
 html,
 body {
   overflow-x: clip;
+}
+
+/* ============================================================
+   Header — added per header polish (design tokens only)
+   ============================================================ */
+
+/* Scrolled state: strengthen the bottom border */
+header.is-scrolled {
+  border-bottom-color: var(--color-hairline-strong);
+}
+
+/* Header hide-on-scroll-down, show-on-scroll-up */
+header[data-header].header-hidden {
+  transform: translateY(-100%);
+  transition: transform 0.22s ease-in-out;
+}
+
+/* Header container: CSS grid with areas — logo | nav | controls */
+.header-container {
+  display: grid;
+  grid-template-areas: "logo nav controls";
+  grid-template-columns: auto 1fr auto;
+  grid-template-rows: auto;
+  gap: 24px;
+  align-items: center;
+  padding: 0 32px;
+  min-height: 72px;
+  box-sizing: border-box;
+  overflow: visible;
+  min-width: 0;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+  transition: height 0.2s ease, padding 0.2s ease, gap 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-container {
+    transition: none;
+  }
+}
+
+/* Stacked mode: logo + controls on row 1, full-width nav grid on row 2 */
+.header-container.header--stacked {
+  grid-template-areas:
+    "logo . controls"
+    "nav    nav  nav";
+  grid-template-columns: auto 1fr auto;
+  grid-template-rows: auto auto;
+  height: auto;
+  padding: 16px 32px;
+  gap: 16px 24px;
+}
+
+.header-logo {
+  grid-area: logo;
+  min-width: 0;
+}
+
+.header-logo .shrink-0,
+.header-logo > * {
+  min-width: 0;
+}
+
+/* Desktop Navigation: inline flex row, centered, never wrap */
+.header-nav {
+  grid-area: nav;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+/* Stacked mode: nav becomes a 4-column grid spanning full width */
+.header-container.header--stacked .header-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px 24px;
+  justify-items: start;
+  width: 100%;
+  min-width: 0;
+  border-top: 1px solid var(--color-hairline);
+  padding-top: 12px;
+}
+
+/* Narrow stacked: 2 columns */
+@media (max-width: 900px) {
+  .header-container.header--stacked .header-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Nav links: never wrap, ellipsis as last resort */
+.header-nav-link {
+  position: relative;
+  font-family: var(--font-mono);
+  font-size: clamp(10px, 1vw, 12px);
+  font-weight: 400;
+  letter-spacing: clamp(1px, 0.15vw, 2px);
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--color-muted);
+  transition: color 150ms ease;
+  min-width: 0;
+}
+.header-nav-link:hover {
+  color: var(--color-ink);
+}
+.header-nav-link[aria-current="page"] {
+  color: var(--color-ink);
+}
+
+.header-nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background-color: var(--color-ink);
+  transform: scaleX(0);
+  transition: transform 150ms ease;
+  transform-origin: left;
+}
+.header-nav-link[aria-current="page"]::after,
+.header-nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Header controls row: theme toggle | language selector | LAUNCH TOOL — one horizontal row, flush right */
+.header-controls {
+  grid-area: controls;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  margin-left: auto;
+  flex-wrap: nowrap;
+  min-width: 0;
+  justify-self: end;
+}
+
+/* Theme toggle: fixed ctrl height, circular */
+.theme-toggle {
+  width: var(--ctrl-h);
+  height: var(--ctrl-h);
+}
+
+/* Language selector: fixed ctrl height, pill, no wrapping */
+.header-lang-trigger {
+  height: var(--ctrl-h);
+  padding: 0 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+/* Compact language selector below 1200px: show globe icon + short code only */
+@media (max-width: 1199px) {
+  .header-lang-trigger .full-only {
+    display: none;
+  }
+  .header-lang-trigger .compact-only {
+    display: inline;
+  }
+}
+@media (min-width: 1200px) {
+  .header-lang-trigger .compact-only {
+    display: none;
+  }
+  .header-lang-trigger .full-only {
+    display: inline;
+  }
+}
+
+/* Language dropdown: absolutely positioned popover below the selector */
+.header-lang-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 1000;
+  min-width: 160px;
+  background-color: var(--color-surface-soft);
+  border: 1px solid var(--color-hairline);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  padding: 6px 0;
+  margin-top: 0;
+  width: auto;
+}
+
+/* Launch tool button: fixed ctrl height, no wrap */
+.btn-header-launch {
+  box-sizing: border-box;
+  height: var(--ctrl-h);
+  padding: 0 20px;
+  min-width: 120px;
+  white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.btn-header-launch .launch-arrow {
+  display: inline-block;
+  transition: transform 150ms ease;
+}
+.btn-header-launch:hover .launch-arrow {
+  transform: translateX(2px);
+}
+
+/* Hamburger: replaces nav on narrow screens */
+.header-hamburger {
+  grid-area: nav;
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  padding: 6px;
+  cursor: pointer;
+  z-index: 40;
+  justify-self: center;
+}
+.header-hamburger .hamburger-bar {
+  width: 24px;
+  height: 1.5px;
+  background-color: var(--color-ink);
+  border-radius: 2px;
+}
+
+/* Desktop (>1099px): show nav, hide hamburger */
+@media (min-width: 1100px) {
+  .header-nav {
+    display: flex;
+  }
+  .header-container.header--stacked .header-nav {
+    display: grid;
+  }
+  .header-hamburger {
+    display: none;
+  }
+  .header-mobile-menu {
+    display: none;
+  }
+}
+
+/* Narrow (<=1099px): hide nav, show hamburger */
+@media (max-width: 1099px) {
+  .header-nav {
+    display: none;
+  }
+  .header-hamburger {
+    display: flex;
+  }
+  .header-mobile-menu {
+    display: block;
+  }
+  .header-mobile-menu.open {
+    display: block;
+  }
+}
+
+/* Mobile menu overlay */
+.header-mobile-menu {
+  display: none;
+  position: absolute;
+  top: 72px;
+  left: 0;
+  right: 0;
+  background-color: color-mix(in srgb, var(--color-canvas) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-hairline);
+  z-index: 30;
+}
+.header-mobile-menu.open {
+  display: block;
+}
+.header-mobile-link {
+  color: var(--color-muted);
+  transition: color 150ms ease;
+}
+.header-mobile-link:hover {
+  color: var(--color-ink);
+}
+
+/* Desktop (>1099px): show nav, hide hamburger */
+@media (min-width: 1100px) {
+  .header-nav {
+    display: flex;
+  }
+  .header-container.header--stacked .header-nav {
+    display: grid;
+  }
+  .header-hamburger {
+    display: none;
+  }
+  .header-mobile-menu {
+    display: none;
+  }
+}
+
+/* Narrow (<=1099px): hide nav, show hamburger */
+@media (max-width: 1099px) {
+  .header-nav {
+    display: none;
+  }
+  .header-hamburger {
+    display: flex;
+  }
+  .header-mobile-menu {
+    display: block;
+  }
+  .header-mobile-menu.open {
+    display: block;
+  }
+}
+
+/* Mobile menu overlay */
+.header-mobile-menu {
+  display: none;
+  position: absolute;
+  top: 72px;
+  left: 0;
+  right: 0;
+  background-color: color-mix(in srgb, var(--color-canvas) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--color-hairline);
+  z-index: 30;
+}
+.header-mobile-menu.open {
+  display: block;
+}
+.header-mobile-link {
+  color: var(--color-muted);
+  transition: color 150ms ease;
+}
+.header-mobile-link:hover {
+  color: var(--color-ink);
+}
+
+/* Focus rings: 2px outline, 2px offset, ink color */
+.focus-visible-ring:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+/* Launch tool button geometry (btn-primary supplies the look) */
+.btn-header-launch {
+  box-sizing: border-box;
+  height: 36px;
+  padding: 0 20px;
+  min-width: 120px;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.btn-header-launch .launch-arrow {
+  display: inline-block;
+  transition: transform 150ms ease;
+}
+.btn-header-launch:hover .launch-arrow {
+  transform: translateX(2px);
+}
+
+/* Reduced motion: disable transitions/animations, keep states */
+@media (prefers-reduced-motion: reduce) {
+  .header-nav-link,
+  .header-nav-link::after,
+  .launch-arrow,
+  .btn-header-launch,
+  .header-lang-trigger,
+  .header-dropdown-item {
+    transition: none !important;
+    animation: none !important;
+  }
+  .header-nav-link[aria-current="page"]::after {
+    transform: scaleX(1);
+  }
+  .btn-header-launch:hover .launch-arrow {
+    transform: none;
+  }
 }

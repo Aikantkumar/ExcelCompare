@@ -38,25 +38,27 @@ const navItems = [
 
 const navLabel = (key: string): string =>
   key === 'faq' ? t(currentLang, 'common.faq', 'FAQ') : t(currentLang, `nav.${key}`, key);
+
+const stackedLocales = ['es', 'de', 'fr', 'pt', 'it'] as Locale[];
+const initialStacked = stackedLocales.includes(currentLang);
 ---
 
-<header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline transition-colors">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+<header class="sticky top-0 z-50 bg-canvas/90 backdrop-blur-md border-b border-hairline transition-colors" data-header>
+  <div class={`header-container ${initialStacked ? 'header--stacked' : ''}`}>
     <!-- Brand Wordmark -->
-    <Wordmark lang={currentLang} />
+    <div class="header-logo shrink-0">
+      <Wordmark lang={currentLang} />
+    </div>
 
     <!-- Desktop Navigation -->
-    <nav class="hidden md:flex items-center space-x-8" aria-label="Main Navigation">
+    <nav class="header-nav" aria-label="Main Navigation">
       {navItems.map((item) => {
         const active = isActive(item.href);
         return (
           <a
             href={localizedHref(item.href)}
-            class={`text-nav transition-colors ${
-              active
-                ? 'text-ink border-b border-ink pb-1 font-semibold'
-                : 'text-muted hover:text-ink'
-            }`}
+            aria-current={active ? 'page' : undefined}
+            class={`header-nav-link ${active ? 'text-ink' : 'hover:text-ink'} focus-visible-ring`}
           >
             {navLabel(item.key)}
           </a>
@@ -64,35 +66,127 @@ const navLabel = (key: string): string =>
       })}
     </nav>
 
-    <!-- Header Actions -->
-    <div class="flex flex-col items-end gap-3 sm:flex-row sm:items-center sm:gap-6">
-      <div class="flex flex-col items-start gap-1.5 sm:items-end">
-        <ThemeToggle />
-        <LanguageSwitcher lang={currentLang} />
-      </div>
-      <a href={localizedHref('/compare')} class="btn-primary text-nav tracking-[2px] min-w-[100px] text-center" style="font-size: 0.75rem; padding: 6px 16px; height: 34px; min-height: auto">
+    <!-- Header Controls: theme toggle, language selector, LAUNCH TOOL (one row, flush right) -->
+    <div class="header-controls">
+      <ThemeToggle />
+      <LanguageSwitcher lang={currentLang} />
+      <a
+        href={localizedHref('/compare')}
+        class="btn-primary btn-header-launch hidden sm:inline-flex whitespace-nowrap min-w-[120px] justify-center items-center group focus-visible-ring"
+      >
         {t(currentLang, 'nav.launchTool', 'LAUNCH TOOL')}
+        <svg class="launch-arrow ml-1 shrink-0 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
       </a>
     </div>
+
+    <!-- Hamburger (shown below ~1100px, replaces nav) -->
+    <button class="header-hamburger" aria-label="Open menu" aria-expanded="false">
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+      <span class="hamburger-bar"></span>
+    </button>
   </div>
 
-  <!-- Mobile Sub-nav -->
-  <div class="md:hidden flex items-center gap-2 border-t border-hairline bg-surface-soft px-2 py-2 overflow-x-auto scrollbar-hide text-[11px] font-mono tracking-wider text-body whitespace-nowrap">
-    {navItems.map((item) => {
-      const active = isActive(item.href);
-      return (
-        <a
-          href={localizedHref(item.href)}
-          class={`text-nav transition-colors whitespace-nowrap ${
-            active
-              ? 'text-ink font-bold underline'
-              : 'text-muted hover:text-ink'
-          }`}
-          style="white-space: nowrap"
-        >
-          {navLabel(item.key)}
-        </a>
-      );
-    })}
+  <!-- Mobile Menu (overlay, shown below ~1100px) -->
+  <div class="header-mobile-menu" id="header-mobile-menu">
+    <nav class="header-mobile-nav" aria-label="Mobile Navigation">
+      {navItems.map((item) => {
+        const active = isActive(item.href);
+        return (
+          <a
+            href={localizedHref(item.href)}
+            aria-current={active ? 'page' : undefined}
+            class={`header-mobile-link ${active ? 'text-ink' : ''} focus-visible-ring block px-4 py-3 text-[12px] font-mono uppercase tracking-wider whitespace-nowrap border-b border-hairline`}
+          >
+            {navLabel(item.key)}
+          </a>
+        );
+      })}
+    </nav>
   </div>
+
+  <script is:inline>
+    (function () {
+      const header = document.querySelector('[data-header]');
+      if (!header) return;
+      const onScroll = () => {
+        const scrolled = window.scrollY > 8;
+        header.classList.toggle('is-scrolled', scrolled);
+
+        if (window.scrollY > lastScrollY) {
+          header.classList.add('header-hidden');
+        } else {
+          header.classList.remove('header-hidden');
+        }
+        lastScrollY = window.scrollY;
+      };
+      let lastScrollY = window.scrollY;
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      const hamburger = header.querySelector('.header-hamburger');
+      const mobileMenu = header.querySelector('#header-mobile-menu');
+      if (hamburger && mobileMenu) {
+        let open = false;
+        const toggle = () => {
+          open = !open;
+          hamburger.setAttribute('aria-expanded', String(open));
+          mobileMenu.classList.toggle('open');
+        };
+        hamburger.addEventListener('click', toggle);
+        mobileMenu.querySelectorAll('a').forEach((a) => a.addEventListener('click', toggle));
+      }
+
+      // Adaptive inline vs stacked header mode based on actual content overflow.
+      const container = header.querySelector('.header-container');
+      const nav = header.querySelector('.header-nav');
+      if (container && nav) {
+        let ticking = false;
+        let lastCheckedWidth = -1;
+        const HYSTERESIS = 24;
+
+        function checkOverflow(force = false) {
+          // Stacked mode only applies when the desktop nav is visible.
+          if (nav.offsetParent === null) {
+            container.classList.remove('header--stacked');
+            return;
+          }
+
+          if (!force) {
+            const width = container.clientWidth;
+            if (lastCheckedWidth !== -1 && Math.abs(width - lastCheckedWidth) <= HYSTERESIS) {
+              return;
+            }
+            lastCheckedWidth = width;
+          }
+
+          // Force inline mode to measure the natural nav width.
+          container.classList.remove('header--stacked');
+          void container.offsetHeight;
+
+          const overflows = nav.scrollWidth > nav.clientWidth + HYSTERESIS;
+          container.classList.toggle('header--stacked', overflows);
+        }
+
+        function scheduleCheck() {
+          if (!ticking) {
+            window.requestAnimationFrame(() => {
+              checkOverflow();
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }
+
+        const ro = new ResizeObserver(() => scheduleCheck());
+        ro.observe(container);
+
+        document.fonts?.ready?.then(() => checkOverflow(true));
+
+        scheduleCheck();
+      }
+    })();
+  </script>
 </header>
