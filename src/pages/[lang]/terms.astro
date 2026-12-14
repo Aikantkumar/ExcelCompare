@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import TermsSection from '../../components/pages/TermsSection.astro';
 import { t } from '../../utils/translations';
-import { locales, defaultLocale, type Locale } from '../../config';
+import { locales, defaultLocale, Locale } from '../../config';
 
 export function getStaticPaths() {
   return locales
