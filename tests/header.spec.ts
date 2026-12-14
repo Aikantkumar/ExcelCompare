@@ -29,7 +29,7 @@ test.describe('header', () => {
           // 2. every desktop nav link is a single line
           if (width >= 1024) {
             const links = page.locator('nav[aria-label="Main Navigation"] a');
-            await expect(links).toHaveCount(7);
+            await expect(links).toHaveCount(5);
             const metrics = await links.evaluateAll((els) =>
               els.map((el) => {
                 const b = el.getBoundingClientRect();

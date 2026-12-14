@@ -32,12 +32,10 @@ const navItems = [
   { key: 'compareColumns', href: '/compare-columns' },
   { key: 'reconcile', href: '/reconcile' },
   { key: 'batchDiff', href: '/batch' },
-  { key: 'help', href: '/help' },
-  { key: 'faq', href: '/faq' },
 ];
 
 const navLabel = (key: string): string =>
-  key === 'faq' ? t(currentLang, 'common.faq', 'FAQ') : t(currentLang, `nav.${key}`, key);
+  t(currentLang, `nav.${key}`, key);
 
 const stackedLocales = ['es', 'de', 'fr', 'pt', 'it'] as Locale[];
 const initialStacked = stackedLocales.includes(currentLang);

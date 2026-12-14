@@ -26,4 +26,81 @@ const keywords = t(localeLang, 'pages.batch.keywords', "excel compare two files,
   ogImage="/og-image.png"
 >
   <BatchSection lang={localeLang} />
+
+  <!-- SEO Content: Comprehensive Tool Guide -->
+  <section class="py-24 bg-canvas border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.batch.seoCaption', 'BATCH COMPARISON EXCEL ONLINE')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.batch.seoTitle', 'Batch Comparison Excel — Queue Multiple File Pairs')} />
+      <div class="prose prose-invert max-w-none text-body font-serif leading-relaxed text-base space-y-8">
+        <p set:html={t(localeLang, 'sections.batch.seoIntro', 'When you need to run batch comparison excel jobs across many file pairs, ExcelCompareColumns delivers a fast, private, browser-based batch diff engine that runs entirely on your device. Whether you are auditing monthly close workbooks, reconciling inventory SKUs across regions, or validating large customer lists, our batch excel tool lets you queue multiple spreadsheet pairs and process them all in a single automated run — generating a consolidated audit summary log — all without sending your data to a remote server.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoWhatIsTitle', 'What Is Batch Comparison Excel?')} />
+        <p set:html={t(localeLang, 'sections.batch.seoWhatIs', 'Batch comparison excel means processing multiple pairs of spreadsheets in one automated queue instead of running comparisons one pair at a time. With ExcelCompareColumns, you can upload many file pairs, let the engine parse and diff each pair locally, and then download a consolidated batch audit report. This is ideal for finance teams, supply chain analysts, and auditors who need to compare dozens of workbooks at once.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoHowToTitle', 'How to Run Batch Excel Comparison')} />
+        <p set:html={t(localeLang, 'sections.batch.seoHowTo', 'Using our batch excel tool takes three steps. First, drop your file pairs into the workspace — .xlsx, .xls, and .csv are supported. Second, review the queued pairs and confirm the sheets or columns to compare. Third, run the batch queue and wait for the consolidated summary log. You can then download printable HTML reports, CSV breakdowns, or Excel workbooks for every pair processed. No sign-up, no credit card, and no software installation required.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoVsTitle', 'Batch Excel Comparison vs Manual Methods')} />
+        <p set:html={t(localeLang, 'sections.batch.seoVs', 'Manual batch file comparison requires opening each workbook, running VLOOKUP or helper columns, copying results into a master sheet, and repeating for every pair. A batch comparison excel utility like ExcelCompareColumns removes that friction. Because processing happens client-side inside Web Workers, sensitive financial records, payroll sheets, and supplier pricing never leave your browser — a critical advantage over cloud batch services that upload your .xlsx files to third-party servers.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoFeaturesTitle', 'Key Capabilities of the Excel Batch Comparison Engine')} />
+        <ul class="list-disc pl-6 space-y-3 text-body font-serif">
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures1', '<strong>Multi-pair queue</strong> — Queue many spreadsheet pairs and process them all in a single automated batch run.')} />
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures2', '<strong>Consolidated audit summary</strong> — Generate one summary log covering every file pair, with match/mismatch counts per pair.')} />
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures3', '<strong>Cell-by-cell diff per pair</strong> — Every changed, added, or deleted cell is color-coded (amber for modified, green for added, red for deleted).')} />
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures4', '<strong>Smart fuzzy row matching</strong> — Inserted or reordered rows do not cascade into false positives; our algorithm aligns rows by content signature.')} />
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures5', '<strong>Export options per pair</strong> — Download printable HTML reports, CSV breakdowns, or Excel workbooks for each processed pair.')} />
+          <li set:html={t(localeLang, 'sections.batch.seoFeatures6', '<strong>Batch queue management</strong> — Add, remove, or reorder file pairs in the queue before running.')} />
+        </ul>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoPrivacyTitle', 'Privacy-First Batch Comparison Excel')} />
+        <p set:html={t(localeLang, 'sections.batch.seoPrivacy', 'Unlike many online batch excel services, ExcelCompareColumns does not store your files. Parsing, diff calculation, and rendering all occur inside Web Workers on your machine. You can disconnect from the internet after loading the page and continue running batch file comparison jobs offline. Network DevTools confirms zero HTTP upload requests when you load or diff workbooks.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoUseCasesTitle', 'Common Use Cases for Batch File Comparison')} />
+        <p set:html={t(localeLang, 'sections.batch.seoUseCases', 'Finance teams use ExcelCompareColumns for batch file comparison across monthly close workbooks, matching ledger entries to bank statements by account code across many files. Supply chain analysts run batch excel sheets jobs to confirm inbound purchase orders against received goods by SKU across regions. HR professionals batch compare employee ID lists across systems to surface headcount discrepancies. IT auditors run batch file difference checks on change logs and system timestamps by record ID.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.batch.seoStartTitle', 'Get Started with Batch Comparison Excel Today')} />
+        <p set:html={t(localeLang, 'sections.batch.seoStart', 'Ready to run batch comparison excel jobs, queue batch excel sheets pairs, or run batch file difference audits across many workbooks? Open the comparison workspace, drop your files, and review instant visual diffs in your local browser. No sign-up, no credit card, and no installation required — just accurate, private spreadsheet comparison whenever you need it.')} />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-24 bg-canvas border-t border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.batch.faqs.caption', 'FREQUENTLY ASKED QUESTIONS')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.batch.faqs.title', 'FAQs About Batch Comparison Excel')} />
+      <div class="space-y-6">
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q1', 'What is batch comparison excel?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a1', 'Batch comparison excel means processing multiple pairs of spreadsheets in one automated queue instead of comparing one pair at a time. ExcelCompareColumns lets you upload many file pairs, diff each pair locally, and download a consolidated batch audit report.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q2', 'How to run batch excel comparison?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a2', 'To run batch excel comparison, drop your file pairs into ExcelCompareColumns, select the sheets or columns to compare for each pair, then run the batch queue. The engine processes every pair and produces a consolidated summary log you can export.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q3', 'What is batch file comparison?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a3', 'Batch file comparison is the process of comparing many pairs of Excel files simultaneously. ExcelCompareColumns queues your file pairs, computes cell-by-cell diffs for each, and generates a unified audit summary so you do not have to compare workbooks one by one.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q4', 'Can I run batch excel sheets comparisons online for free?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a4', 'Yes. ExcelCompareColumns is a free online tool for batch excel sheets comparison. No sign-up, no credit card, and no software installation required. Just drop your files, queue the pairs, and run the batch comparison.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q5', 'Is my data safe when I run batch file difference checks online?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a5', 'Yes. ExcelCompareColumns performs 100% of parsing and comparison locally inside Web Workers in your browser. Your spreadsheet data never leaves your device, nothing is stored on a server, and there are zero HTTP upload requests.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q6', 'What file formats does batch comparison excel support?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a6', 'ExcelCompareColumns supports .xlsx, .xls, and .csv files for batch comparison excel jobs. You can queue any combination of these formats and process them all in one automated batch run.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.batch.faqs.q7', 'Can I export results from each batch file comparison pair?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.batch.faqs.a7', 'Yes. After running batch file comparison, you can download printable HTML reports, CSV breakdowns, or Excel workbooks for each processed pair, plus a consolidated summary log across the entire batch queue.')} />
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>

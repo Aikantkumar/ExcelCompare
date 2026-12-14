@@ -26,4 +26,50 @@ const keywords = t(localeLang, 'pages.compare.keywords', "excel compare, excel c
   ogImage="/og-image.png"
 >
   <CompareSection lang={localeLang} />
+
+  <!-- SEO Content: Comprehensive Tool Guide -->
+  <section class="py-24 bg-canvas border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.compare.seoCaption', 'EXCEL COMPARE TWO SHEETS ONLINE')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.compare.seoTitle', 'Excel Compare Two Sheets Online — File & Column Diff Tool')} />
+      <div class="prose prose-invert max-w-none text-body font-serif leading-relaxed text-base space-y-8">
+        <p set:html={t(localeLang, 'sections.compare.seoIntro', 'When you need to excel compare two sheets, two files, or two columns, ExcelCompareColumns delivers a fast, private, browser-based engine that runs entirely on your device. Whether you are auditing financial ledgers, reconciling inventory SKUs, or validating customer lists, our excel compare online tool lets you upload two workbooks, run a cell-by-cell diff, and review every change — all without sending your data to a remote server.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoWhatIsTitle', 'What Is Excel Compare?')} />
+        <p set:html={t(localeLang, 'sections.compare.seoWhatIs', 'Excel compare means taking two spreadsheets and determining which values exist in both, which appear only on the left, and which appear only on the right. With ExcelCompareColumns, you can excel compare two sheets within the same workbook or across separate files. Our engine performs this set logic instantly, isolating matching values, unique left values, and unique right values so you can export clean results for downstream reporting.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoMatchesTitle', 'Excel Compare Two Sheets for Matches')} />
+        <p set:html={t(localeLang, 'sections.compare.seoMatches', 'Many users arrive looking to excel compare two sheets for matches — for example, verifying that a new subscriber list overlaps with a master CRM export, or confirming that received goods match inbound purchase orders. Our column and sheet comparison mode handles both cases with a single click, showing intersection values side by side. You can instantly identify matching rows, shared SKUs, and overlapping records without writing VLOOKUP formulas or helper columns.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoDifferencesTitle', 'Excel Compare Two Sheets for Differences')} />
+        <p set:html={t(localeLang, 'sections.compare.seoDifferences', 'Others need to excel compare two sheets for differences — such as identifying product SKUs removed from a price sheet, flagging variance in monthly close workbooks, or spotting drifted timestamps in change logs. Our diff engine highlights every changed, added, or deleted cell: amber for modified, green for added, red for deleted. You can review each difference at the cell level, add audit annotations, and export a printable HTML or CSV report.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoHowToTitle', 'How to Excel Compare Two Sheets Online')} />
+        <p set:html={t(localeLang, 'sections.compare.seoHowTo', 'Using our excel compare online tool takes three steps. First, drop File 1 and File 2 into the workspace — .xlsx, .xls, and .csv are supported. Second, select the sheets or columns you want to compare. Third, run the diff and review synchronized, color-coded results with lockstep scrolling. No sign-up, no credit card, and no software installation required.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoOnlineTitle', 'Excel Compare Online vs Desktop Methods')} />
+        <p set:html={t(localeLang, 'sections.compare.seoOnline', 'Traditional desktop methods require complex formulas, VLOOKUP helper columns, or manual sorting. An excel compare online utility like ExcelCompareColumns removes that friction. Because processing happens client-side inside Web Workers, sensitive financial records, payroll sheets, and supplier pricing never leave your browser — a critical advantage over cloud diff services that upload your .xlsx files to third-party servers.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoFeaturesTitle', 'Key Capabilities of the Excel Comparison Engine')} />
+        <ul class="list-disc pl-6 space-y-3 text-body font-serif">
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures1', '<strong>Cell-by-cell diff</strong> — Every changed, added, or deleted cell is color-coded (amber for modified, green for added, red for deleted).')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures2', '<strong>Formula inspection</strong> — We compare underlying Excel formulas, not just displayed values, so <code>=SUM(A1:A10)</code> vs <code>=SUM(A1:A9)</code> is caught immediately.')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures3', '<strong>Smart fuzzy row matching</strong> — Inserted or reordered rows do not cascade into false positives; our algorithm aligns rows by content signature.')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures4', '<strong>Synchronized scrolling</strong> — Lockstep navigation across both sheets keeps related rows in view simultaneously.')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures5', '<strong>Cell annotations</strong> — Click any diff cell to add audit notes, then export the annotated report.')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures6', '<strong>Export options</strong> — Download printable HTML reports, CSV breakdowns, or Excel workbooks.')} />
+          <li set:html={t(localeLang, 'sections.compare.seoFeatures7', '<strong>Batch queue</strong> — Process multiple file pairs in one automated run with a consolidated summary log.')} />
+        </ul>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoPrivacyTitle', 'Privacy-First Excel Compare Online')} />
+        <p set:html={t(localeLang, 'sections.compare.seoPrivacy', 'Unlike many online excel compare services, ExcelCompareColumns does not store your files. Parsing, diff calculation, and rendering all occur inside Web Workers on your machine. You can disconnect from the internet after loading the page and continue comparing spreadsheets offline. Network DevTools confirms zero HTTP upload requests when you load or diff workbooks.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoUseCasesTitle', 'Common Use Cases for Excel Compare Two Sheets')} />
+        <p set:html={t(localeLang, 'sections.compare.seoUseCases', 'Finance teams use ExcelCompareColumns to excel compare two sheets in monthly close workbooks, catching variance before it hits the general ledger. Supply chain analysts run excel compare two sheets to confirm inbound purchase orders against received goods. HR professionals compare two lists of employee IDs across systems to surface headcount discrepancies. IT auditors use excel compare dates to verify change logs and system timestamps.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.compare.seoStartTitle', 'Get Started with Excel Compare Online Today')} />
+        <p set:html={t(localeLang, 'sections.compare.seoStart', 'Ready to excel compare two sheets, excel compare two columns, or run a full excel compare two files audit? Open the comparison workspace, drop your workbooks, and review instant visual diffs in your local browser. No sign-up, no credit card, and no installation required — just accurate, private spreadsheet comparison whenever you need it.')} />
+      </div>
+    </div>
+  </section>
 </Layout>

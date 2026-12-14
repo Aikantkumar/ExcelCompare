@@ -1,23 +1,181 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CompareToolContainer from '../components/comparison/CompareToolContainer.jsx';
----
+import { t } from '../../utils/translations';
+import { defaultLocale, type Locale } from '../../config';
+
+const lang = defaultLocale as Locale;
 
 <Layout
-  title="Excel Compare Two Files — Online Spreadsheet Diff with Sync Scroll"
-  description="Compare two Excel files online. Cell-by-cell diff, formula inspection, synchronized scrolling, and annotations for excel compare two sheets, two columns, two cells, dates, and lists. 100% private."
-  keywords="excel compare, excel compare two files, excel compare two sheets, excel compare two cells, excel compare dates, excel compare two lists, online excel compare"
+  lang={lang}
+  title="Compare Two Excel Sheets Online | ExcelCompareColumns"
+  description="Compare two Excel sheets online with cell-by-cell diff formula inspection and annotations. Private processing no file uploads. Try it free online."
+  keywords="excel compare, excel compare online, excel compare two sheets, excel compare two sheets for matches, excel compare two sheets for differences, excel compare two files, excel compare two columns, online excel compare"
   ogImage="/og-image.png"
 >
   <div class="py-8 bg-canvas">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4">
-      <div class="text-caption text-link">MODE 01</div>
-      <h1 class="text-display-md text-ink">VISUAL FILE COMPARISON ENGINE</h1>
+      <div class="text-caption text-link">{t(lang, 'sections.compare.seoCaption', 'EXCEL COMPARE TWO SHEETS ONLINE')}</div>
+      <h1 class="text-display-md text-ink">{t(lang, 'sections.compare.seoTitle', 'Excel Compare Two Sheets Online — File & Column Diff Tool')}</h1>
       <p class="font-serif text-muted text-base mt-1">
-        Top-bottom stacked & side-by-side synchronized scrolling Excel spreadsheet comparison with formula detection, overlapped merge view & annotations.
+        Cell-by-cell diff, formula inspection, synchronized scrolling, and annotations for excel compare two sheets for matches and differences. 100% private client-side processing.
       </p>
     </div>
 
-    <CompareToolContainer client:only="react" initialMode="stacked" />
+    <CompareToolContainer client:only="react" initialMode="stacked" locale={lang} />
   </div>
+
+  <!-- SEO Content: Comprehensive Tool Guide -->
+  <section class="py-24 bg-canvas border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(lang, 'common.aboutTheTool', 'ABOUT THE TOOL')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12">Excel Compare Two Sheets Online — File & Column Diff Tool</h2>
+      <div class="prose prose-invert max-w-none text-body font-serif leading-relaxed text-base space-y-8">
+        <p>
+          When you need to <strong>excel compare two sheets</strong>, two files, or two columns, ExcelCompareColumns delivers a fast, private, browser-based engine that runs entirely on your device. Whether you are auditing financial ledgers, reconciling inventory SKUs, or validating customer lists, our <strong>excel compare online</strong> tool lets you upload two workbooks, run a cell-by-cell diff, and review every change — all without sending your data to a remote server.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">What Is Excel Compare?</h3>
+        <p>
+          Excel compare means taking two spreadsheets and determining which values exist in both, which appear only on the left, and which appear only on the right. With ExcelCompareColumns, you can <strong>excel compare two sheets</strong> within the same workbook or across separate files. Our engine performs this set logic instantly, isolating matching values, unique left values, and unique right values so you can export clean results for downstream reporting.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Excel Compare Two Sheets for Matches</h3>
+        <p>
+          Many users arrive looking to <strong>excel compare two sheets for matches</strong> — for example, verifying that a new subscriber list overlaps with a master CRM export, or confirming that received goods match inbound purchase orders. Our column and sheet comparison mode handles both cases with a single click, showing intersection values side by side. You can instantly identify matching rows, shared SKUs, and overlapping records without writing VLOOKUP formulas or helper columns.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Excel Compare Two Sheets for Differences</h3>
+        <p>
+          Others need to <strong>excel compare two sheets for differences</strong> — such as identifying product SKUs removed from a price sheet, flagging variance in monthly close workbooks, or spotting drifted timestamps in change logs. Our diff engine highlights every changed, added, or deleted cell: amber for modified, green for added, red for deleted. You can review each difference at the cell level, add audit annotations, and export a printable HTML or CSV report.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">How to Excel Compare Two Sheets Online</h3>
+        <p>
+          Using our <strong>excel compare online</strong> tool takes three steps. First, drop File 1 and File 2 into the workspace — .xlsx, .xls, and .csv are supported. Second, select the sheets or columns you want to compare. Third, run the diff and review synchronized, color-coded results with lockstep scrolling. No sign-up, no credit card, and no software installation required.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Excel Compare Online vs Desktop Methods</h3>
+        <p>
+          Traditional desktop methods require complex formulas, VLOOKUP helper columns, or manual sorting. An <strong>excel compare online</strong> utility like ExcelCompareColumns removes that friction. Because processing happens client-side inside Web Workers, sensitive financial records, payroll sheets, and supplier pricing never leave your browser — a critical advantage over cloud diff services that upload your .xlsx files to third-party servers.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Key Capabilities of the Excel Comparison Engine</h3>
+        <ul class="list-disc pl-6 space-y-3 text-body font-serif">
+          <li><strong>Cell-by-cell diff</strong> — Every changed, added, or deleted cell is color-coded (amber for modified, green for added, red for deleted).</li>
+          <li><strong>Formula inspection</strong> — We compare underlying Excel formulas, not just displayed values, so <code>=SUM(A1:A10)</code> vs <code>=SUM(A1:A9)</code> is caught immediately.</li>
+          <li><strong>Smart fuzzy row matching</strong> — Inserted or reordered rows do not cascade into false positives; our algorithm aligns rows by content signature.</li>
+          <li><strong>Synchronized scrolling</strong> — Lockstep navigation across both sheets keeps related rows in view simultaneously.</li>
+          <li><strong>Cell annotations</strong> — Click any diff cell to add audit notes, then export the annotated report.</li>
+          <li><strong>Export options</strong> — Download printable HTML reports, CSV breakdowns, or Excel workbooks.</li>
+          <li><strong>Batch queue</strong> — Process multiple file pairs in one automated run with a consolidated summary log.</li>
+        </ul>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Privacy-First Excel Compare Online</h3>
+        <p>
+          Unlike many <strong>online excel compare</strong> services, ExcelCompareColumns does not store your files. Parsing, diff calculation, and rendering all occur inside Web Workers on your machine. You can disconnect from the internet after loading the page and continue comparing spreadsheets offline. Network DevTools confirms zero HTTP upload requests when you load or diff workbooks.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Common Use Cases for Excel Compare Two Sheets</h3>
+        <p>
+          Finance teams use ExcelCompareColumns to <strong>excel compare two sheets</strong> in monthly close workbooks, catching variance before it hits the general ledger. Supply chain analysts run <strong>excel compare two sheets</strong> to confirm inbound purchase orders against received goods. HR professionals compare two lists of employee IDs across systems to surface headcount discrepancies. IT auditors use <strong>excel compare dates</strong> to verify change logs and system timestamps.
+        </p>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4">Get Started with Excel Compare Online Today</h3>
+        <p>
+          Ready to <strong>excel compare two sheets</strong>, <strong>excel compare two columns</strong>, or run a full <strong>excel compare two files</strong> audit? Open the comparison workspace, drop your workbooks, and review instant visual diffs in your local browser. No sign-up, no credit card, and no installation required — just accurate, private spreadsheet comparison whenever you need it.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-16 bg-canvas border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+      <div class="text-center space-y-4">
+        <div class="text-caption text-link">FREQUENTLY ASKED QUESTIONS</div>
+        <h2 class="text-display-lg text-ink">COMMON QUESTIONS ABOUT EXCEL COMPARE</h2>
+      </div>
+
+      {[
+        {
+          label: "GENERAL",
+          faqs: [
+            {
+              question: "Is ExcelCompareColumns free to use?",
+              answer: "Yes. ExcelCompareColumns is a browser-based spreadsheet comparison tool available at no cost. All features run locally in your browser with no account required.",
+            },
+            {
+              question: "What file formats are supported?",
+              answer: "ExcelCompareColumns supports Excel workbooks (.xlsx) and comma-separated values (.csv). You can load two files at a time for side-by-side visual diffing.",
+            },
+            {
+              question: "Do I need to create an account?",
+              answer: "No account is required. Open the site, drop in your files, and start comparing immediately.",
+            },
+          ],
+        },
+        {
+          label: "USING THE TOOL",
+          faqs: [
+            {
+              question: "How do I compare two Excel sheets?",
+              answer: "Use File Comparison mode. Drop both files into File 1 and File 2. The engine parses all worksheets locally and presents a side-by-side view with synchronized scrolling. Modified cells render in soft amber, added rows in emerald green, deleted rows in rose red, and formula changes in deep indigo.",
+            },
+            {
+              question: "How to compare two columns in Excel?",
+              answer: "Use the Compare Columns tool. Select the column from File 1 and File 2, then run the comparison. The engine computes set intersection, unique left values, and unique right values, with instant CSV download of matching and non-matching rows.",
+            },
+            {
+              question: "How to compare two columns in Excel for matches?",
+              answer: "Select the matches / intersection mode. ExcelCompareColumns returns only values that exist in both columns, which you can review and export as CSV for downstream reporting.",
+            },
+            {
+              question: "How to compare two columns in Excel for differences?",
+              answer: "Choose the differences mode to surface values unique to the left column and values unique to the right column, displayed side by side with color-coded results.",
+            },
+            {
+              question: "How to compare two lists in Excel?",
+              answer: "Use Compare Columns mode for list-based comparison. Pick the column from each file containing your lists (e.g. email subscriber lists, part numbers, or product SKUs). The tool computes intersection, unique left values, and unique right values instantly.",
+            },
+            {
+              question: "How do I compare two sets of data?",
+              answer: "Choose the comparison mode that fits your data: File Comparison for full sheet diffs, Compare Columns for two-list set operations, or Reconciliation for ID-based matching across unordered rows.",
+            },
+          ],
+        },
+        {
+          label: "TECHNICAL",
+          faqs: [
+            {
+              question: "Does ExcelCompareColumns upload my files to a server?",
+              answer: "No. All parsing, comparison, and rendering runs 100% locally in your browser using Web Workers and SheetJS. Your spreadsheets never leave your device, and the tool works offline once loaded.",
+            },
+            {
+              question: "Does ExcelCompareColumns inspect formulas or only displayed values?",
+              answer: "ExcelCompareColumns inspects underlying formulas (e.g. `=SUM(A1:A100)` vs `=SUM(A1:A99)`), highlighting subtle calculation errors before they reach production.",
+            },
+            {
+              question: "Can I export the comparison results?",
+              answer: "Yes. Click “Export Diff” in the toolbar to generate a high-density, printable HTML report suitable for PDF conversion. Column and reconciliation results can be downloaded as CSV.",
+            },
+            {
+              question: "Does it work offline?",
+              answer: "Yes. Once the page has loaded, you can disconnect your internet entirely and continue diffing files offline.",
+            },
+          ],
+        },
+      ].map(({ label, faqs }) => (
+        <div class="space-y-6 font-serif text-body leading-relaxed">
+          <h3 class="text-title-md text-ink font-mono">{label}</h3>
+          {faqs.map(({ question, answer }) => (
+            <div class="border border-hairline bg-surface-soft p-8 space-y-4">
+              <h4 class="text-title-md text-ink font-mono">{question}</h4>
+              <p>{answer}</p>
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  </section>
 </Layout>

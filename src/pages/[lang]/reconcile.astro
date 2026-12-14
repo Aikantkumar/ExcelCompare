@@ -26,4 +26,94 @@ const keywords = t(localeLang, 'pages.reconcile.keywords', "excel compare two li
   ogImage="/og-image.png"
 >
   <ReconcileSection lang={localeLang} />
+
+  <!-- SEO Content: Comprehensive Tool Guide -->
+  <section class="py-24 bg-canvas border-b border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.reconcile.seoCaption', 'RECONCILE EXCEL SHEETS ONLINE')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.reconcile.seoTitle', 'Reconcile Excel Sheets Online — ID-Based Key/Value Match')} />
+      <div class="prose prose-invert max-w-none text-body font-serif leading-relaxed text-base space-y-8">
+        <p set:html={t(localeLang, 'sections.reconcile.seoIntro', 'When you need to reconcile excel sheets or reconcile excel data, ExcelCompareColumns delivers a fast, private, browser-based ID-based reconciliation engine that runs entirely on your device. Whether you are matching SKUs, account codes, employee IDs, or invoice numbers, our reconcile excel tool lets you upload two workbooks, select a primary key column and a value column, and instantly flag mismatches, exact matches, left-only, and right-only records — all without sending your data to a remote server.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoWhatIsTitle', 'What Is ID-Based Reconciliation?')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoWhatIs', 'ID-based reconciliation means matching rows across two spreadsheets using a primary key column (such as SKU, Account Code, Employee ID, or Invoice Number) rather than relying on row order. ExcelCompareColumns aligns records by key ID across both files, then compares target values to surface exact matches, mismatches, and records that exist only on one side. This is the most reliable way to reconcile excel sheets when rows have been inserted, deleted, or reordered between versions.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoHowToTitle', 'How to Reconcile Excel Sheets')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoHowTo', 'Using our reconcile excel tool takes three steps. First, drop File 1 and File 2 into the workspace — .xlsx, .xls, and .csv are supported. Second, select the Primary Key / ID column (e.g. SKU or Account Code) and the Value Column to Reconcile from each file. Third, run the reconciliation and review exact matches, mismatches, left-only, right-only, and duplicate-key results side by side. No sign-up, no credit card, and no software installation required.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoVsTitle', 'Reconcile Excel Online vs VLOOKUP Methods')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoVs', 'Traditional desktop methods require VLOOKUP, INDEX/MATCH, helper columns, and manual sorting. An reconcile excel online utility like ExcelCompareColumns removes that friction. Because processing happens client-side inside Web Workers, sensitive financial records, payroll sheets, and supplier pricing never leave your browser — a critical advantage over cloud reconciliation services that upload your .xlsx files to third-party servers.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoFeaturesTitle', 'Key Capabilities of the Excel Reconciliation Engine')} />
+        <ul class="list-disc pl-6 space-y-3 text-body font-serif">
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures1', '<strong>Primary key matching</strong> — Match rows by ID column (SKU, Account Code, Employee ID, Invoice Number) regardless of row order or sorting.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures2', '<strong>Exact matches & mismatches</strong> — Surface values that match exactly, values that differ, and keys that exist only on the left or only on the right.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures3', '<strong>Duplicate key detection</strong> — Warns when 2+ duplicate keys exist so you can pick a more unique column before reconciling.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures4', '<strong>Smart fuzzy row matching</strong> — Inserted or reordered rows do not cascade into false positives; our algorithm aligns rows by content signature.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures5', '<strong>Cell annotations</strong> — Click any reconciled cell to add audit notes, then export the annotated report.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures6', '<strong>Export options</strong> — Download printable HTML reports, CSV breakdowns, or Excel workbooks.')} />
+          <li set:html={t(localeLang, 'sections.reconcile.seoFeatures7', '<strong>Batch queue</strong> — Process multiple file pairs in one automated run with a consolidated summary log.')} />
+        </ul>
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoPrivacyTitle', 'Privacy-First Reconcile Excel Online')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoPrivacy', 'Unlike many online reconcile excel services, ExcelCompareColumns does not store your files. Parsing, diff calculation, and rendering all occur inside Web Workers on your machine. You can disconnect from the internet after loading the page and continue reconciling spreadsheets offline. Network DevTools confirms zero HTTP upload requests when you load or reconcile workbooks.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoUseCasesTitle', 'Common Use Cases for Reconcile Excel Sheets')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoUseCases', 'Finance teams use ExcelCompareColumns to reconcile excel sheets in monthly close workbooks, matching ledger entries to bank statements by account code. Supply chain analysts reconcile excel sheets to confirm inbound purchase orders against received goods by SKU. HR professionals reconcile employee ID lists across systems to surface headcount discrepancies. IT auditors reconcile change logs and system timestamps by record ID.')} />
+
+        <h3 class="text-title-md text-ink mt-8 mb-4" set:html={t(localeLang, 'sections.reconcile.seoStartTitle', 'Get Started with Reconcile Excel Today')} />
+        <p set:html={t(localeLang, 'sections.reconcile.seoStart', 'Ready to reconcile excel sheets, match SKUs by primary key, or flag value mismatches across workbooks? Open the reconciliation workspace, drop your files, and review instant ID-based match results in your local browser. No sign-up, no credit card, and no installation required — just accurate, private spreadsheet reconciliation whenever you need it.')} />
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-24 bg-canvas border-t border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.reconcile.faqs.caption', 'FREQUENTLY ASKED QUESTIONS')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.reconcile.faqs.title', 'FAQs About Reconcile Excel Sheets')} />
+      <div class="space-y-6">
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q1', 'How to reconcile excel sheets?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a1', 'Use ExcelCompareColumns to reconcile excel sheets. Upload your two workbooks, select the primary key / ID column (e.g. SKU or Account Code) and the value column from each file, then run the reconciliation. The tool shows exact matches, mismatches, left-only, and right-only records — all processed locally in your browser.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q2', 'How to reconcile excel by primary key?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a2', 'To reconcile excel by primary key, load File 1 and File 2 into ExcelCompareColumns, pick the ID column from each side, choose the value column to compare, and run the match. Records are aligned by key ID regardless of row order, so inserted or deleted rows do not cause false mismatches.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q3', 'What is ID-based reconciliation in Excel?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a3', 'ID-based reconciliation matches rows across two Excel files using a primary key column rather than row position. ExcelCompareColumns computes exact matches, mismatches, left-only, right-only, and duplicate-key results so you can reconcile excel sheets accurately even when data has been reordered.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q4', 'Can I reconcile excel sheets online for free?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a4', 'Yes. ExcelCompareColumns is a free online tool to reconcile excel sheets. No sign-up, no credit card, and no software installation required. Just drop your files, select the key and value columns, and reconcile instantly.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q5', 'Is my data safe when I reconcile excel online?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a5', 'Yes. ExcelCompareColumns performs 100% of parsing and reconciliation locally inside Web Workers in your browser. Your spreadsheet data never leaves your device, nothing is stored on a server, and there are zero HTTP upload requests.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q6', 'How to reconcile in excel?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a6', 'To reconcile in excel, use ExcelCompareColumns to upload two workbooks, select a primary key / ID column from each file, and run the reconciliation. The tool shows exact matches, mismatches, left-only, and right-only records — all processed locally without uploading your data.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q7', 'How to reconcile data in excel?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a7', 'To reconcile data in excel, load File 1 and File 2 into ExcelCompareColumns, pick the key column and the value column from each side, then run the match. Records are aligned by ID regardless of row order, so reordered or inserted rows do not cause false mismatches.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q8', 'How to reconcile two excel sheets?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a8', 'To reconcile two excel sheets, drop both files into ExcelCompareColumns, choose the primary key column (e.g. SKU or Account Code) and the value column to compare, and run the ID-based match. You get exact matches, mismatches, and unique records on each side, exportable as CSV or HTML.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q9', 'What is the best way to reconcile excel sheets?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a9', 'The best way to reconcile excel sheets is with an ID-based reconciliation tool like ExcelCompareColumns. It matches rows by primary key rather than row position, catches value mismatches, detects duplicate keys, and works entirely client-side so your data stays private.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.reconcile.faqs.q10', 'Does reconcile excel work offline?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.reconcile.faqs.a10', 'Yes. ExcelCompareColumns performs reconciliation inside Web Workers in your browser. Once the page loads, you can disconnect from the internet and continue to reconcile excel files offline, with zero HTTP upload requests.')} />
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>
