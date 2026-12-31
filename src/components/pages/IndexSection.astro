@@ -2,6 +2,7 @@
 import Hero from '../landing/Hero.astro';
 import FeatureGrid from '../landing/FeatureGrid.astro';
 import CompareToolContainer from '../comparison/CompareToolContainer.jsx';
+import FaqSection from '../pages/FaqSection.astro';
 import { localizeHref } from '../../utils/links';
 import { t } from '../../utils/translations';
 import type { Locale } from '../../config';
@@ -82,6 +83,9 @@ const localizedHref = (href: string) => localizeHref(lang, href);
     </div>
   </div>
 </section>
+
+<!-- FAQ Section -->
+<FaqSection lang={lang} />
 
 <!-- Featured Badges -->
 <section class="py-12 bg-canvas flex flex-wrap justify-center items-center gap-6">
