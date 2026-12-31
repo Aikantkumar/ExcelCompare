@@ -560,7 +560,21 @@
       "seoUseCasesTitle": "Häufige Anwendungsfälle für den Vergleich von Zwei Excel-Tabellenblättern",
       "seoUseCases": "Finanzteams verwenden ExcelCompareColumns, um zwei Excel-Tabellenblätter in Monatsschluss-Arbeitsmappen zu vergleichen und Abweichungen zu erkennen, bevor sie ins Hauptbuch gelangen. Supply-Chain-Analysten führen Tabellenblätter-Vergleiche durch, um eingehende Bestellungen gegen empfangene Waren zu bestätigen. HR-Profis vergleichen zwei Mitarbeiter-ID-Listen über Systeme hinweg, um Personalabweichungen zu identifizieren. IT-Prüfer verwenden Excel-Datum-Vergleiche, um Änderungsprotokolle und Systemzeitstempel zu verifizieren.",
       "seoStartTitle": "Starten Sie noch heute mit Excel Online-Vergleich",
-      "seoStart": "Bereit, zwei Excel-Tabellenblätter zu vergleichen, zwei Excel-Spalten zu vergleichen oder einen vollständigen Audit von Zwei Dateien Vergleichen durchzuführen? Öffnen Sie den Vergleichsarbeitsbereich, legen Sie Ihre Arbeitsmappen ab und prüfen Sie sofortige visuelle Differenzen in Ihrem lokalen Browser. Keine Anmeldung, keine Kreditkarte und keine Installation erforderlich – nur präziser, privater Tabellenkalkulationsvergleich wann immer Sie ihn benötigen."
+      "seoStart": "Bereit, zwei Excel-Tabellenblätter zu vergleichen, zwei Excel-Spalten zu vergleichen oder einen vollständigen Audit von Zwei Dateien Vergleichen durchzuführen? Öffnen Sie den Vergleichsarbeitsbereich, legen Sie Ihre Arbeitsmappen ab und prüfen Sie sofortige visuelle Differenzen in Ihrem lokalen Browser. Keine Anmeldung, keine Kreditkarte und keine Installation erforderlich – nur präziser, privater Tabellenkalkulationsvergleich wann immer Sie ihn benötigen.",
+      "faqs": {
+        "caption": "HÄUFIG GESTELLTE FRAGEN",
+        "title": "Häufig Gestellte Fragen zu Excel Compare",
+        "q1": "Wie vergleiche ich zwei Excel-Dateien?",
+        "a1": "Verwenden Sie ExcelCompareColumns, um zwei Excel-Dateien zu vergleichen. Laden Sie Ihre beiden Arbeitsmappen hoch, führen Sie eine Zell-für-Zell-Differenz durch und überprüfen Sie jede Änderung — alles lokal in Ihrem Browser verarbeitet, ohne Ihre Dateien hochzuladen.",
+        "q2": "Wie vergleiche ich zwei Tabellenblätter in Excel?",
+        "a2": "Um zwei Tabellenblätter in Excel zu vergleichen, laden Sie Datei 1 und Datei 2 in ExcelCompareColumns, wählen Sie die zu vergleichenden Tabellenblätter oder Spalten aus und führen Sie den Differenzvergleich durch. Das Tool zeigt synchronisierte, farbcodierte Ergebnisse mit schrittweiser Navigation an.",
+        "q3": "Kann ich zwei Spalten in Excel auf Übereinstimmungen vergleichen?",
+        "a3": "Ja. ExcelCompareColumns unterstützt den Spalten-Set-Vergleich. Wählen Sie eine Spalte aus jeder Datei aus und der Engine isoliert Schnittwerte, nur-links-Werte und nur-rechts-Werte — ohne VLOOKUP-Formeln oder Hilfsspalten.",
+        "q4": "Kann ich zwei Excel-Dateien kostenlos online vergleichen?",
+        "a4": "Ja. ExcelCompareColumns ist ein kostenloses Online-Tool zum Vergleichen von zwei Excel-Dateien. Keine Anmeldung, keine Kreditkarte und keine Software-Installation erforderlich. Legen Sie einfach Ihre Dateien ab und vergleichen Sie sofort.",
+        "q5": "Sind meine Daten sicher, wenn ich Dateien online vergleiche?",
+        "a5": "Ja. ExcelCompareColumns führt 100 % der Analyse und des Vergleichs lokal innerhalb von Web-Workern in Ihrem Browser durch. Ihre Tabellendaten verlassen Ihr Gerät nie, nichts wird auf einem Server gespeichert und es gibt keine HTTP-Upload-Anfragen."
+      }
     },
     "contact": {
       "caption": "KONTAKT AUFNEHMEN",

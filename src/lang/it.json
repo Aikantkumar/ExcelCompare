@@ -560,7 +560,21 @@
       "seoUseCasesTitle": "Casi d'Uso Comuni per Confrontare Due Fogli Excel",
       "seoUseCases": "I team finanziari usano ExcelCompareColumns per confrontare due fogli Excel nelle cartelle di chiusura mensile, individuando varianze prima che raggiungano il libro mastro generale. Gli analisti della supply chain eseguono il confronto di due fogli Excel per confermare ordini di acquisto in entrata rispetto alla merce ricevuta. I professionisti HR confrontano due liste di ID dipendenti tra sistemi per evidenziare discrepanze di headcount. Gli auditor IT usano il confronto date Excel per verificare log di modifiche e timestamp di sistema.",
       "seoStartTitle": "Inizia con Excel Confronta Online Oggi",
-      "seoStart": "Pronto per confrontare due fogli Excel, confrontare due colonne Excel, o eseguire un audit completo di confronto due file Excel? Apri l'area di confronto, trascina le tue cartelle di lavoro e rivedi differenze visive istantanee nel tuo browser locale. Nessuna registrazione, carta di credito o installazione richiesta — solo confronto di fogli di calcolo accurato e privato quando ne hai bisogno."
+      "seoStart": "Pronto per confrontare due fogli Excel, confrontare due colonne Excel, o eseguire un audit completo di confronto due file Excel? Apri l'area di confronto, trascina le tue cartelle di lavoro e rivedi differenze visive istantanee nel tuo browser locale. Nessuna registrazione, carta di credito o installazione richiesta — solo confronto di fogli di calcolo accurato e privato quando ne hai bisogno.",
+      "faqs": {
+        "caption": "DOMANDE FREQUENTI",
+        "title": "Domande Frequenti su Excel Compare",
+        "q1": "Come confrontare due file Excel?",
+        "a1": "Usa ExcelCompareColumns per confrontare due file Excel. Carica le tue due cartelle di lavoro, esegui una differenza cella per cella ed esamina ogni cambio — il tutto elaborato localmente nel tuo browser senza caricare i tuoi file.",
+        "q2": "Come confrontare due fogli in Excel?",
+        "a2": "Per confrontare due fogli in Excel, carica File 1 e File 2 in ExcelCompareColumns, seleziona i fogli o le colonne che desideri confrontare ed esegui il confronto. Lo strumento mostra risultati sincronizzati e codificati per colore con scorrimento sincronizzato.",
+        "q3": "Posso confrontare due colonne in Excel per corrispondenze?",
+        "a3": "Sì. ExcelCompareColumns supporta il confronto per insieme di colonne. Scegli una colonna da ciascun file e il motore isola valori di intersezione, unici a sinistra e unici a destra — senza formule VLOOKUP o colonne helper.",
+        "q4": "Posso confrontare due file Excel online gratuitamente?",
+        "a4": "Sì. ExcelCompareColumns è uno strumento online gratuito per confrontare due file Excel. Nessuna registrazione, nessuna carta di credito e nessuna installazione di software richiesta. Trascina semplicemente i tuoi file e confronta istantaneamente.",
+        "q5": "I miei dati sono al sicuro quando confronto file online?",
+        "a5": "Sì. ExcelCompareColumns esegue il 100% dell'analisi e del confronto localmente all'interno di Web Worker nel tuo browser. I tuoi dati di foglio di calcolo non lasciano mai il tuo dispositivo, nulla viene memorizzato su un server e non ci sono richieste di upload HTTP."
+      }
     },
     "contact": {
       "caption": "METTITI IN CONTATTO",

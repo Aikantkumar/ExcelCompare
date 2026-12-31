@@ -560,7 +560,21 @@
       "seoUseCasesTitle": "Cas d'Utilisation Courants pour Comparer Deux Feuilles Excel",
       "seoUseCases": "Les équipes financières utilisent ExcelCompareColumns pour comparer deux feuilles Excel dans les classeurs de clôture mensuelle, détectant les écarts avant qu'ils n'atteignent le grand livre général. Les analystes de la chaîne d'approvisionnement exécutent la comparaison de deux feuilles Excel pour confirmer les bons de commande entrants contre les marchandises reçues. Les professionnels des RH comparent deux listes d'identifiants d'employés entre systèmes pour faire apparaître les écarts d'effectifs. Les auditeurs informatiques utilisent la comparaison de dates Excel pour vérifier les journaux de modifications et les horodatages système.",
       "seoStartTitle": "Commencez avec Excel Compare en Ligne Aujourd'hui",
-      "seoStart": "Prêt à comparer deux feuilles Excel, comparer deux colonnes Excel, ou exécuter un audit complet de comparaison de deux fichiers Excel ? Ouvrez l'espace de comparaison, déposez vos classeurs, et révisionnez les différences visuelles instantanées dans votre navigateur local. Pas d'inscription, pas de carte bancaire, et aucune installation requise — juste une comparaison de feuilles de calcul précise et privée quand vous en avez besoin."
+      "seoStart": "Prêt à comparer deux feuilles Excel, comparer deux colonnes Excel, ou exécuter un audit complet de comparaison de deux fichiers Excel ? Ouvrez l'espace de comparaison, déposez vos classeurs, et révisionnez les différences visuelles instantanées dans votre navigateur local. Pas d'inscription, pas de carte bancaire, et aucune installation requise — juste une comparaison de feuilles de calcul précise et privée quand vous en avez besoin.",
+      "faqs": {
+        "caption": "FOIRE AUX QUESTIONS",
+        "title": "Questions Fréquentes sur Excel Compare",
+        "q1": "Comment comparer deux fichiers Excel ?",
+        "a1": "Utilisez ExcelCompareColumns pour comparer deux fichiers Excel. Téléchargez vos deux classeurs, exécutez une différence cellule par cellule et examinez chaque changement — le tout traité localement dans votre navigateur sans envoyer vos fichiers.",
+        "q2": "Comment comparer deux feuilles dans Excel ?",
+        "a2": "Pour comparer deux feuilles dans Excel, chargez le fichier 1 et le fichier 2 dans ExcelCompareColumns, sélectionnez les feuilles ou colonnes à comparer, puis exécutez la différence. L'outil affiche des résultats synchronisés et codés par couleur avec défilement pas à pas.",
+        "q3": "Puis-je comparer deux colonnes dans Excel pour les correspondances ?",
+        "a3": "Oui. ExcelCompareColumns prend en charge la comparaison par ensemble de colonnes. Choisissez une colonne de chaque fichier et le moteur isole les valeurs d'intersection, uniques à gauche et uniques à droite — sans formules VLOOKUP ni colonnes auxiliaires.",
+        "q4": "Puis-je comparer deux fichiers Excel en ligne gratuitement ?",
+        "a4": "Oui. ExcelCompareColumns est un outil en ligne gratuit pour comparer deux fichiers Excel. Pas d'inscription, pas de carte bancaire, et aucun logiciel à installer. Déposez simplement vos fichiers et comparez instantanément.",
+        "q5": "Mes données sont-elles sécurisées lorsque je compare des fichiers en ligne ?",
+        "a5": "Oui. ExcelCompareColumns effectue 100 % de l'analyse et de la comparaison localement dans des Web Workers dans votre navigateur. Vos données de tableur ne quittent jamais votre appareil, rien n'est stocké sur un serveur, et il n'y a aucune requête d'envoi HTTP."
+      }
     },
     "contact": {
       "caption": "CONTACTEZ-NOUS",

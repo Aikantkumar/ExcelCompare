@@ -72,4 +72,34 @@ const keywords = t(localeLang, 'pages.compare.keywords', "excel compare, excel c
       </div>
     </div>
   </section>
+
+  <!-- FAQ Section -->
+  <section class="py-24 bg-canvas border-t border-hairline">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-caption text-link text-center mb-6">{t(localeLang, 'sections.compare.faqs.caption', 'FREQUENTLY ASKED QUESTIONS')}</div>
+      <h2 class="text-display-lg text-ink text-center mb-12" set:html={t(localeLang, 'sections.compare.faqs.title', 'FAQs About Excel Compare')} />
+      <div class="space-y-6">
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.compare.faqs.q1', 'How to compare two Excel files?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.compare.faqs.a1', 'Use ExcelCompareColumns to compare two Excel files. Upload your two workbooks, run a cell-by-cell diff, and review every change — all processed locally in your browser without uploading your files.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.compare.faqs.q2', 'How to compare two sheets in Excel?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.compare.faqs.a2', 'To compare two sheets in Excel, load File 1 and File 2 into ExcelCompareColumns, select the sheets or columns you want to compare, and run the diff. The tool shows synchronized, color-coded results with lockstep scrolling.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.compare.faqs.q3', 'Can I compare two columns in Excel for matches?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.compare.faqs.a3', 'Yes. ExcelCompareColumns supports column set comparison. Pick a column from each file and the engine isolates intersection values, unique left values, and unique right values — no VLOOKUP formulas or helper columns needed.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.compare.faqs.q4', 'Can I compare two Excel files online for free?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.compare.faqs.a4', 'Yes. ExcelCompareColumns is a free online tool to compare two Excel files. No sign-up, no credit card, and no software installation required. Just drop your files and compare instantly.')} />
+        </div>
+        <div class="bg-surface p-6 rounded-lg border border-hairline">
+          <h3 class="text-title-sm text-ink font-semibold mb-2" set:html={t(localeLang, 'sections.compare.faqs.q5', 'Is my data safe when I compare files online?')} />
+          <p class="text-body leading-relaxed" set:html={t(localeLang, 'sections.compare.faqs.a5', 'Yes. ExcelCompareColumns performs 100% of parsing and comparison locally inside Web Workers in your browser. Your spreadsheet data never leaves your device, nothing is stored on a server, and there are zero HTTP upload requests.')} />
+        </div>
+      </div>
+    </div>
+  </section>
 </Layout>

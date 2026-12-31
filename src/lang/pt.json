@@ -560,7 +560,21 @@
       "seoUseCasesTitle": "Casos de Uso Comuns para Comparar Duas Planilhas do Excel",
       "seoUseCases": "Equipes financeiras usam o ExcelCompareColumns para comparar duas planilhas do Excel em pastas de trabalho de fechamento mensal, detectando variações antes que elas atinham o livro razão geral. Analistas de cadeia de suprimentos executam comparação de duas planilhas do Excel para confirmar pedidos de compra de entrada contra mercadorias recebidas. Profissionais de RH comparam duas listas de IDs de funcionários entre sistemas para mostrar discrepâncias de headcount. Auditores de TI usam comparação de datas do Excel para verificar registros de alterações e carimbos de data/hora do sistema.",
       "seoStartTitle": "Comece com o Excel Comparar Online Hoje",
-      "seoStart": "Pronto para comparar duas planilhas do Excel, comparar duas colunas do Excel, ou executar uma auditoria completa de comparar dois arquivos do Excel? Abra o workspace de comparação, solte suas pastas de trabalho e revise diferenças visuais instantâneas no seu navegador local. Sem inscrição, sem cartão de crédito e sem instalação — apenas comparação de planilhas precisa e privada sempre que você precisar."
+      "seoStart": "Pronto para comparar duas planilhas do Excel, comparar duas colunas do Excel, ou executar uma auditoria completa de comparar dois arquivos do Excel? Abra o workspace de comparação, solte suas pastas de trabalho e revise diferenças visuais instantâneas no seu navegador local. Sem inscrição, sem cartão de crédito e sem instalação — apenas comparação de planilhas precisa e privada sempre que você precisar.",
+      "faqs": {
+        "caption": "PERGUNTAS FREQUENTES",
+        "title": "Perguntas Frequentes Sobre Comparação de Excel",
+        "q1": "Como comparar dois arquivos do Excel?",
+        "a1": "Use o ExcelCompareColumns para comparar dois arquivos do Excel. Envie suas duas pastas de trabalho, execute uma diferença célula por célula e revise cada alteração — tudo processado localmente no seu navegador sem enviar seus arquivos.",
+        "q2": "Como comparar duas planilhas no Excel?",
+        "a2": "Para comparar duas planilhas no Excel, carregue o Arquivo 1 e o Arquivo 2 no ExcelCompareColumns, selecione as planilhas ou colunas que deseja comparar e execute a diferença. A ferramenta mostra resultados sincronizados e codificados por cor com rolagem sincronizada.",
+        "q3": "Posso comparar duas colunas no Excel para correspondências?",
+        "a3": "Sim. O ExcelCompareColumns suporta comparação por conjunto de colunas. Escolha uma coluna de cada arquivo e o motor isola valores de interseção, únicos à esquerda e únicos à direita — sem fórmulas VLOOKUP ou colunas auxiliares.",
+        "q4": "Posso comparar dois arquivos do Excel online de graça?",
+        "a4": "Sim. O ExcelCompareColumns é uma ferramenta online gratuita para comparar dois arquivos do Excel. Sem cadastro, sem cartão de crédito e sem instalação de software. Basta soltar seus arquivos e comparar instantaneamente.",
+        "q5": "Meus dados estão seguros quando comparo arquivos online?",
+        "a5": "Sim. O ExcelCompareColumns executa 100% da análise e da comparação localmente dentro de Web Workers no seu navegador. Seus dados de planilha nunca saem do seu dispositivo, nada é armazenado em um servidor e não há requisições de upload HTTP."
+      }
     },
     "contact": {
       "caption": "ENTRE EM CONTATO",
